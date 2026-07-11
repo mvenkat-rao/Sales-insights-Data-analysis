@@ -1,3 +1,12 @@
+
+
+ http://localhost:5173/
+
+
+
+
+
+
 # Sales Insights & Business Performance Data Analysis
 
 A complete, end-to-end Sales Insights & Data Analysis project featuring a Python (Pandas, NumPy) data pipeline and a premium React-based dashboard visualization.
