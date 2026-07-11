@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer ID,Segment,Region,Category,Sub-Category,Product Name,Sales,Quantity,Profit
+CA-2024-100000,2024-04-12,CG-10436,Consumer,Central,Office Supplies,Appliances,Mini Fridge 4L,558.72,5,49.73
+CA-2024-100001,2024-11-26,CG-10459,Consumer,South,Office Supplies,Binders,3-Ring Binder 2-inch,20.89,2,5.95
+CA-2024-100002,2025-01-20,CG-10192,Consumer,East,Furniture,Tables,Standing Desk 140x70,3018.47,9,310.79
+CA-2024-100003,2025-11-12,CG-10476,Home Office,West,Furniture,Bookcases,Industrial Pipe Shelves,439.42,3,86.04
+CA-2024-100004,2025-05-19,CG-10131,Consumer,Central,Office Supplies,Paper,Premium Copy Paper A4,94.78,7,27.06
+CA-2024-100005,2024-01-14,CG-10242,Corporate,East,Furniture,Chairs,Steelcase Gesture,1706.77,4,206.2
+CA-2024-100006,2025-03-03,CG-10264,Home Office,Central,Furniture,Chairs,Ergohuman Mesh,929.25,2,25.95
+CA-2024-100007,2025-01-24,CG-10054,Corporate,South,Furniture,Chairs,Secretlab Titan,949.52,2,175.54
+CA-2024-100008,2024-09-26,CG-10351,Home Office,South,Furniture,Bookcases,Corner Bookcase,1474.52,9,237.59
+CA-2024-100009,2026-01-18,CG-10338,Home Office,East,Furniture,Chairs,Ergohuman Mesh,3884.98,9,-33.73
+CA-2024-100010,2026-05-06,CG-10327,Consumer,South,Technology,Printers,Brother HL-L2350DW,1805.63,8,360.6
+CA-2024-100011,2025-01-26,CG-10163,Home Office,East,Office Supplies,Paper,Cardstock Heavyweight,108.17,7,30.15
+CA-2024-100012,2024-07-19,CG-10328,Corporate,East,Office Supplies,Art,Prismacolor Colored Pencils,206.64,8,40.88
+CA-2024-100013,2025-12-26,CG-10475,Home Office,East,Office Supplies,Paper,Sticky Notes Pack,47.35,3,9.01
+CA-2024-100014,2026-02-05,CG-10398,Home Office,Central,Technology,Accessories,Apple Pencil,135.94,3,42.02
+CA-2024-100015,2025-07-17,CG-10096,Corporate,East,Office Supplies,Art,Faber-Castell Dual Markers,108.86,4,21.74
+CA-2024-100016,2024-08-30,CG-10086,Corporate,West,Technology,Laptops,MacBook Air M3,6445.75,5,2261.93
+CA-2024-100017,2025-07-09,CG-10340,Corporate,West,Office Supplies,Appliances,Dyson Desk Fan,906.54,7,117.4
+CA-2024-100018,2024-08-12,CG-10385,Consumer,Central,Furniture,Chairs,Ergohuman Mesh,3891.87,9,-34.39
+CA-2024-100019,2025-02-14,CG-10137,Corporate,East,Technology,Accessories,Anker USB-C Hub,435.43,8,100.5
+CA-2024-100020,2025-08-30,CG-10472,Consumer,South,Technology,Laptops,MacBook Air M3,4557.0,4,1476.81
+CA-2024-100021,2025-01-21,CG-10113,Consumer,East,Technology,Accessories,Logitech MX Master 3S,100.05,2,16.3
+CA-2024-100022,2026-01-05,CG-10225,Consumer,Central,Furniture,Tables,Standing Desk 140x70,1991.66,6,235.08
+CA-2024-100023,2024-07-21,CG-10184,Home Office,East,Office Supplies,Binders,Expanding File Organizer,51.32,5,10.69
+CA-2024-100024,2025-05-25,CG-10240,Consumer,East,Office Supplies,Binders,Expanding File Organizer,30.55,3,6.7
+CA-2024-100025,2025-02-06,CG-10346,Home Office,Central,Office Supplies,Appliances,Air Purifier Home,785.29,7,174.91
+CA-2024-100026,2025-10-01,CG-10039,Corporate,South,Technology,Accessories,Keychron K2 Keyboard,415.21,9,158.27
+CA-2024-100027,2024-10-24,CG-10099,Home Office,South,Furniture,Furnishings,LED Desk Lamp,160.95,4,1.68
+CA-2024-100028,2024-10-30,CG-10254,Consumer,East,Office Supplies,Art,Faber-Castell Dual Markers,218.21,9,50.51
+CA-2024-100029,2024-05-10,CG-10404,Corporate,South,Technology,Printers,Brother HL-L2350DW,233.08,1,87.32
+CA-2024-100030,2026-05-01,CG-10254,Home Office,South,Furniture,Chairs,Secretlab Titan,3649.1,9,-35.75
+CA-2024-100031,2024-12-03,CG-10194,Corporate,Central,Technology,Smartphones,OnePlus 12,722.89,1,197.69
+CA-2024-100032,2026-03-26,CG-10404,Home Office,Central,Technology,Printers,HP LaserJet Pro,770.45,3,163.81
+CA-2024-100033,2025-10-31,CG-10038,Corporate,East,Office Supplies,Binders,Expanding File Organizer,19.4,2,4.1
+CA-2024-100034,2026-05-28,CG-10448,Consumer,East,Technology,Printers,Canon imageCLASS,904.86,4,281.74
+CA-2024-100035,2024-01-17,CG-10172,Corporate,East,Furniture,Chairs,Steelcase Gesture,1416.88,3,266.75
+CA-2024-100036,2024-12-14,CG-10497,Corporate,East,Office Supplies,Art,Sketchbook A4,22.88,1,2.89
+CA-2024-100037,2024-06-09,CG-10256,Home Office,South,Furniture,Chairs,Steelcase Gesture,2805.86,6,259.58
+CA-2024-100038,2026-03-02,CG-10114,Home Office,West,Office Supplies,Binders,Sheet Protectors Pack,19.29,2,5.06
+CA-2024-100039,2025-01-27,CG-10299,Corporate,South,Office Supplies,Paper,Cardstock Heavyweight,103.32,7,11.78
+CA-2024-100040,2025-02-11,CG-10013,Corporate,Central,Technology,Printers,HP LaserJet Pro,1029.99,4,335.25
+CA-2024-100041,2025-02-03,CG-10142,Home Office,Central,Office Supplies,Appliances,Dyson Desk Fan,237.05,2,51.68
+CA-2024-100042,2024-02-20,CG-10153,Corporate,Central,Furniture,Chairs,Steelcase Gesture,2565.14,6,-103.35
+CA-2024-100043,2026-02-21,CG-10054,Home Office,South,Technology,Smartphones,OnePlus 12,3817.23,5,1493.73
+CA-2024-100044,2024-04-12,CG-10196,Corporate,East,Furniture,Bookcases,Ladder Shelf,974.05,7,-16.38
+CA-2024-100045,2025-01-04,CG-10124,Corporate,West,Office Supplies,Paper,Notebook Grid Journal,44.45,3,3.09
+CA-2024-100046,2026-01-10,CG-10474,Consumer,West,Office Supplies,Art,Faber-Castell Dual Markers,113.95,5,31.77
+CA-2024-100047,2026-01-20,CG-10290,Corporate,West,Technology,Printers,HP LaserJet Pro,1284.57,5,358.62
+CA-2024-100048,2025-12-04,CG-10447,Consumer,West,Technology,Accessories,Apple Pencil,157.74,3,24.23
+CA-2024-100049,2024-08-07,CG-10069,Home Office,East,Furniture,Tables,Solid Oak Dining Table,1309.09,4,-59.84
+CA-2024-100050,2025-04-18,CG-10432,Consumer,Central,Technology,Laptops,Dell XPS 13,5878.21,5,1786.76
+CA-2024-100051,2026-04-16,CG-10100,Corporate,South,Office Supplies,Binders,Presentation Folder,30.02,3,7.93
+CA-2024-100052,2024-11-20,CG-10493,Home Office,West,Technology,Printers,Brother HL-L2350DW,1015.09,4,250.77
+CA-2024-100053,2025-01-14,CG-10033,Consumer,East,Office Supplies,Art,Faber-Castell Dual Markers,79.81,3,16.99
+CA-2024-100054,2024-02-12,CG-10044,Consumer,East,Office Supplies,Binders,Presentation Folder,30.71,3,4.12
+CA-2024-100055,2024-03-30,CG-10264,Consumer,West,Furniture,Tables,Solid Oak Dining Table,666.5,2,49.33
+CA-2024-100056,2026-04-05,CG-10114,Consumer,Central,Technology,Printers,Brother HL-L2350DW,2386.57,9,526.26
+CA-2024-100057,2025-01-28,CG-10357,Consumer,South,Office Supplies,Paper,Sticky Notes Pack,58.46,4,14.27
+CA-2024-100058,2025-10-25,CG-10151,Corporate,South,Technology,Printers,HP LaserJet Pro,1837.8,7,622.34
+CA-2024-100059,2026-05-22,CG-10286,Consumer,East,Furniture,Furnishings,Desk Organizer,347.04,9,60.34
+CA-2024-100060,2024-06-25,CG-10100,Consumer,East,Office Supplies,Appliances,Mini Fridge 4L,916.74,7,200.94
+CA-2024-100061,2025-07-17,CG-10339,Corporate,Central,Technology,Smartphones,Google Pixel 8,7277.33,9,1478.62
+CA-2024-100062,2025-07-18,CG-10151,Consumer,Central,Technology,Smartphones,Samsung Galaxy S24,6155.44,7,1009.29
+CA-2024-100063,2024-06-11,CG-10215,Consumer,Central,Office Supplies,Binders,Sheet Protectors Pack,94.71,9,19.37
+CA-2024-100064,2024-09-09,CG-10230,Home Office,West,Technology,Printers,Epson EcoTank,2394.84,9,782.06
+CA-2024-100065,2025-05-31,CG-10029,Consumer,West,Office Supplies,Appliances,Air Purifier Home,129.13,1,14.1
+CA-2024-100066,2024-11-22,CG-10217,Consumer,South,Furniture,Furnishings,Area Rug 5x7,126.65,3,11.35
+CA-2024-100067,2024-03-31,CG-10202,Corporate,Central,Office Supplies,Binders,Sheet Protectors Pack,19.87,2,1.27
+CA-2024-100068,2025-04-20,CG-10456,Consumer,Central,Technology,Accessories,Logitech MX Master 3S,152.5,3,59.56
+CA-2024-100069,2024-07-09,CG-10369,Consumer,South,Technology,Laptops,MacBook Air M3,7635.04,6,3011.83
+CA-2024-100070,2024-06-21,CG-10317,Home Office,East,Furniture,Chairs,Secretlab Titan,2138.85,5,264.9
+CA-2024-100071,2025-03-16,CG-10402,Home Office,East,Technology,Laptops,Lenovo ThinkPad X1,1230.61,1,364.36
+CA-2024-100072,2025-10-17,CG-10471,Consumer,Central,Furniture,Furnishings,Desk Organizer,313.25,8,-7.3
+CA-2024-100073,2025-01-07,CG-10008,Corporate,South,Furniture,Furnishings,Memory Foam Cushion,76.26,2,3.06
+CA-2024-100074,2026-01-09,CG-10192,Home Office,West,Office Supplies,Paper,Premium Copy Paper A4,14.73,1,2.96
+CA-2024-100075,2026-01-21,CG-10413,Consumer,West,Office Supplies,Paper,Cardstock Heavyweight,29.5,2,5.76
+CA-2024-100076,2025-03-25,CG-10010,Corporate,West,Office Supplies,Paper,Premium Copy Paper A4,103.14,7,25.21
+CA-2024-100077,2024-05-25,CG-10224,Home Office,East,Office Supplies,Paper,Cardstock Heavyweight,147.69,9,38.48
+CA-2024-100078,2025-04-05,CG-10417,Corporate,East,Office Supplies,Art,Faber-Castell Dual Markers,113.91,5,30.32
+CA-2024-100079,2025-12-09,CG-10351,Consumer,West,Office Supplies,Paper,Sticky Notes Pack,78.39,5,18.76
+CA-2024-100080,2024-03-23,CG-10145,Consumer,West,Technology,Laptops,MacBook Air M3,3437.81,3,693.77
+CA-2024-100081,2025-03-24,CG-10369,Corporate,South,Office Supplies,Appliances,Nespresso Coffee Machine,238.86,2,61.59
+CA-2024-100082,2024-11-01,CG-10268,Consumer,West,Technology,Laptops,Dell XPS 13,10994.3,9,2968.59
+CA-2024-100083,2024-07-25,CG-10229,Consumer,West,Furniture,Bookcases,Ladder Shelf,973.64,7,-45.14
+CA-2024-100084,2026-03-16,CG-10306,Corporate,West,Furniture,Bookcases,Ladder Shelf,486.37,3,18.03
+CA-2024-100085,2024-06-14,CG-10481,Home Office,South,Furniture,Bookcases,Industrial Pipe Shelves,467.79,3,69.76
+CA-2024-100086,2024-05-17,CG-10184,Consumer,West,Technology,Printers,Brother HL-L2350DW,1818.34,8,554.96
+CA-2024-100087,2025-03-25,CG-10205,Corporate,Central,Office Supplies,Appliances,Nespresso Coffee Machine,362.68,3,59.85
+CA-2024-100088,2026-04-27,CG-10095,Home Office,West,Technology,Accessories,Keychron K2 Keyboard,150.46,3,59.17
+CA-2024-100089,2024-03-01,CG-10122,Home Office,Central,Technology,Smartphones,Samsung Galaxy S24,4405.15,6,793.63
+CA-2024-100090,2024-08-20,CG-10012,Corporate,West,Furniture,Chairs,Steelcase Gesture,3719.76,9,261.45
+CA-2024-100091,2024-08-01,CG-10239,Corporate,Central,Office Supplies,Appliances,Mini Fridge 4L,114.65,1,28.84
+CA-2024-100092,2025-09-16,CG-10355,Consumer,South,Office Supplies,Art,Watercolor Paint Set,199.38,8,40.79
+CA-2024-100093,2024-03-18,CG-10216,Corporate,East,Furniture,Tables,Coffee Table Wood,2594.55,8,315.99
+CA-2024-100094,2026-01-19,CG-10363,Home Office,South,Technology,Laptops,Dell XPS 13,7246.97,6,1526.34
+CA-2024-100095,2025-09-22,CG-10485,Corporate,Central,Technology,Smartphones,Google Pixel 8,4634.4,6,833.92
+CA-2024-100096,2024-05-24,CG-10013,Consumer,South,Furniture,Bookcases,Billy Bookcase,275.22,2,23.19
+CA-2024-100097,2024-02-03,CG-10111,Consumer,South,Office Supplies,Binders,3-Ring Binder 2-inch,48.63,5,10.28
+CA-2024-100098,2026-01-07,CG-10443,Home Office,East,Furniture,Chairs,Herman Miller Aeron,405.68,1,2.57
+CA-2024-100099,2025-08-04,CG-10112,Corporate,Central,Furniture,Tables,Solid Oak Dining Table,3022.19,8,-90.49
+CA-2024-100100,2024-08-30,CG-10031,Consumer,South,Office Supplies,Binders,Presentation Folder,43.76,4,11.66
+CA-2024-100101,2025-10-07,CG-10118,Consumer,West,Furniture,Bookcases,Industrial Pipe Shelves,1408.98,9,118.02
+CA-2024-100102,2024-01-26,CG-10435,Consumer,South,Technology,Laptops,Dell XPS 13,7503.77,6,1499.83
+CA-2024-100103,2025-06-15,CG-10113,Home Office,East,Furniture,Tables,Conference Table,2134.12,6,-24.35
+CA-2024-100104,2026-05-17,CG-10333,Home Office,Central,Technology,Laptops,Dell XPS 13,8898.08,8,1475.69
+CA-2024-100105,2024-06-20,CG-10386,Consumer,South,Furniture,Furnishings,LED Desk Lamp,180.11,5,-3.75
+CA-2024-100106,2025-07-03,CG-10419,Corporate,Central,Technology,Smartphones,Samsung Galaxy S24,1479.78,2,492.35
+CA-2024-100107,2024-05-16,CG-10418,Home Office,Central,Technology,Printers,Brother HL-L2350DW,1364.43,6,471.24
+CA-2024-100108,2026-02-17,CG-10361,Consumer,West,Furniture,Bookcases,Billy Bookcase,797.19,5,92.71
+CA-2024-100109,2025-02-13,CG-10062,Consumer,East,Furniture,Chairs,Steelcase Gesture,3565.4,8,457.96
+CA-2024-100110,2026-03-10,CG-10179,Consumer,West,Technology,Accessories,Apple Pencil,47.32,1,17.74
+CA-2024-100111,2025-05-17,CG-10450,Corporate,East,Office Supplies,Art,Watercolor Paint Set,163.19,6,33.77
+CA-2024-100112,2025-07-07,CG-10448,Home Office,Central,Technology,Smartphones,OnePlus 12,5681.93,7,2269.49
+CA-2024-100113,2025-03-16,CG-10097,Consumer,East,Office Supplies,Art,Faber-Castell Dual Markers,101.4,4,24.4
+CA-2024-100114,2025-09-26,CG-10330,Consumer,West,Furniture,Chairs,Secretlab Titan,1784.52,4,180.22
+CA-2024-100115,2024-01-15,CG-10157,Consumer,East,Office Supplies,Appliances,Air Purifier Home,216.59,2,43.23
+CA-2024-100116,2024-10-18,CG-10282,Home Office,Central,Technology,Printers,Canon imageCLASS,2033.36,8,508.77
+CA-2024-100117,2026-03-25,CG-10346,Corporate,Central,Furniture,Chairs,Ergohuman Mesh,920.06,2,-41.84
+CA-2024-100118,2026-04-07,CG-10171,Consumer,South,Technology,Printers,Canon imageCLASS,253.81,1,76.57
+CA-2024-100119,2024-02-20,CG-10029,Corporate,South,Technology,Laptops,Lenovo ThinkPad X1,7766.32,7,1622.98
+CA-2024-100120,2024-12-11,CG-10110,Corporate,Central,Technology,Smartphones,Google Pixel 8,4818.08,6,1434.92
+CA-2024-100121,2025-10-22,CG-10431,Consumer,East,Technology,Laptops,HP Spectre x360,9730.01,9,2270.74
+CA-2024-100122,2025-07-28,CG-10244,Consumer,West,Office Supplies,Binders,Presentation Folder,67.86,7,15.9
+CA-2024-100123,2025-06-12,CG-10128,Home Office,Central,Office Supplies,Art,Prismacolor Colored Pencils,203.11,8,18.56
+CA-2024-100124,2025-05-15,CG-10344,Consumer,East,Technology,Accessories,Apple Pencil,283.21,6,57.54
+CA-2024-100125,2024-02-18,CG-10455,Consumer,South,Technology,Smartphones,OnePlus 12,5146.21,6,1460.33
+CA-2024-100126,2024-12-25,CG-10049,Home Office,East,Technology,Laptops,Lenovo ThinkPad X1,3391.13,3,1270.02
+CA-2024-100127,2024-02-01,CG-10158,Consumer,East,Technology,Smartphones,Samsung Galaxy S24,6511.94,8,1455.49
+CA-2024-100128,2025-01-05,CG-10175,Corporate,West,Furniture,Furnishings,LED Desk Lamp,79.95,2,11.3
+CA-2024-100129,2025-10-05,CG-10385,Consumer,Central,Office Supplies,Art,Sketchbook A4,77.16,3,11.74
+CA-2024-100130,2024-03-27,CG-10055,Corporate,Central,Technology,Printers,HP LaserJet Pro,2124.89,9,441.49
+CA-2024-100131,2025-03-18,CG-10255,Consumer,South,Furniture,Chairs,Secretlab Titan,2105.35,5,238.3
+CA-2024-100132,2024-09-20,CG-10418,Home Office,South,Furniture,Furnishings,Desk Organizer,174.22,4,-2.57
+CA-2024-100133,2026-01-04,CG-10311,Corporate,Central,Furniture,Bookcases,Billy Bookcase,1123.11,7,-21.68
+CA-2024-100134,2025-07-01,CG-10285,Corporate,West,Technology,Accessories,Logitech MX Master 3S,193.43,4,68.91
+CA-2024-100135,2025-12-07,CG-10471,Home Office,South,Technology,Smartphones,Samsung Galaxy S24,7108.02,9,1589.47
+CA-2024-100136,2025-05-14,CG-10342,Consumer,West,Furniture,Furnishings,Area Rug 5x7,296.79,7,16.71
+CA-2024-100137,2024-04-24,CG-10209,Corporate,East,Furniture,Chairs,Herman Miller Aeron,2972.35,7,330.71
+CA-2024-100138,2025-05-08,CG-10004,Corporate,West,Technology,Smartphones,Samsung Galaxy S24,5805.17,7,2064.59
+CA-2024-100139,2024-05-07,CG-10341,Corporate,South,Technology,Laptops,Dell XPS 13,1177.26,1,323.0
+CA-2024-100140,2025-08-10,CG-10087,Consumer,West,Furniture,Chairs,Secretlab Titan,3860.86,9,513.67
+CA-2024-100141,2025-09-01,CG-10268,Consumer,East,Technology,Accessories,Anker USB-C Hub,49.19,1,12.09
+CA-2024-100142,2025-09-25,CG-10046,Corporate,South,Furniture,Bookcases,Billy Bookcase,413.13,3,58.97
+CA-2024-100143,2024-01-29,CG-10149,Home Office,South,Office Supplies,Appliances,Air Purifier Home,125.32,1,25.39
+CA-2024-100144,2024-11-05,CG-10098,Home Office,Central,Furniture,Tables,Standing Desk 140x70,2640.37,8,-111.43
+CA-2024-100145,2024-05-27,CG-10467,Home Office,South,Office Supplies,Paper,Cardstock Heavyweight,30.74,2,5.18
+CA-2024-100146,2024-03-13,CG-10201,Consumer,East,Technology,Smartphones,Google Pixel 8,6316.58,8,1336.59
+CA-2024-100147,2024-05-10,CG-10498,Consumer,South,Office Supplies,Binders,Presentation Folder,18.41,2,2.37
+CA-2024-100148,2026-03-27,CG-10445,Consumer,West,Technology,Accessories,Logitech MX Master 3S,420.67,8,130.3
+CA-2024-100149,2024-03-21,CG-10215,Consumer,West,Furniture,Furnishings,LED Desk Lamp,79.83,2,0.42
+CA-2024-100150,2025-05-03,CG-10365,Corporate,Central,Furniture,Furnishings,Area Rug 5x7,37.44,1,3.44
+CA-2024-100151,2024-09-06,CG-10391,Corporate,Central,Technology,Accessories,Logitech MX Master 3S,162.73,3,63.91
+CA-2024-100152,2025-12-27,CG-10477,Corporate,Central,Furniture,Furnishings,Area Rug 5x7,115.66,3,18.19
+CA-2024-100153,2024-09-29,CG-10014,Home Office,South,Office Supplies,Appliances,Air Purifier Home,258.48,2,47.19
+CA-2024-100154,2024-07-01,CG-10471,Home Office,Central,Technology,Printers,HP LaserJet Pro,1445.63,6,443.05
+CA-2024-100155,2024-01-16,CG-10493,Corporate,South,Furniture,Tables,Coffee Table Wood,1127.72,3,-50.39
+CA-2024-100156,2026-01-28,CG-10269,Consumer,West,Office Supplies,Art,Watercolor Paint Set,91.05,4,6.57
+CA-2024-100157,2024-11-13,CG-10245,Consumer,South,Office Supplies,Paper,Cardstock Heavyweight,130.58,9,23.59
+CA-2024-100158,2025-07-30,CG-10478,Consumer,Central,Technology,Laptops,HP Spectre x360,2302.23,2,479.79
+CA-2024-100159,2025-10-26,CG-10432,Consumer,East,Furniture,Bookcases,Billy Bookcase,146.75,1,-2.77
+CA-2024-100160,2024-07-05,CG-10293,Consumer,East,Office Supplies,Appliances,Dyson Desk Fan,903.69,7,258.62
+CA-2024-100161,2024-01-11,CG-10062,Consumer,West,Technology,Accessories,Keychron K2 Keyboard,189.27,4,73.0
+CA-2024-100162,2025-07-28,CG-10310,Consumer,Central,Technology,Laptops,Dell XPS 13,2344.36,2,373.18
+CA-2024-100163,2025-05-20,CG-10259,Corporate,East,Technology,Laptops,Lenovo ThinkPad X1,9044.76,7,3454.54
+CA-2024-100164,2026-06-08,CG-10241,Consumer,Central,Furniture,Bookcases,Industrial Pipe Shelves,311.76,2,-3.59
+CA-2024-100165,2024-06-08,CG-10227,Corporate,East,Technology,Accessories,Logitech MX Master 3S,485.54,9,177.24
+CA-2024-100166,2024-09-23,CG-10105,Home Office,Central,Technology,Smartphones,Google Pixel 8,7707.16,9,1224.33
+CA-2024-100167,2025-04-07,CG-10040,Consumer,East,Office Supplies,Art,Prismacolor Colored Pencils,190.11,8,9.75
+CA-2024-100168,2024-09-07,CG-10389,Corporate,West,Furniture,Chairs,Ergohuman Mesh,2471.16,5,-85.55
+CA-2024-100169,2024-10-27,CG-10224,Corporate,East,Office Supplies,Binders,Sheet Protectors Pack,82.59,8,15.36
+CA-2024-100170,2026-01-18,CG-10289,Corporate,South,Office Supplies,Appliances,Air Purifier Home,111.78,1,10.07
+CA-2024-100171,2026-02-19,CG-10363,Consumer,East,Technology,Laptops,HP Spectre x360,6752.48,6,2501.18
+CA-2024-100172,2025-07-10,CG-10314,Consumer,Central,Office Supplies,Art,Prismacolor Colored Pencils,131.09,5,11.82
+CA-2024-100173,2024-12-21,CG-10258,Corporate,East,Technology,Printers,Canon imageCLASS,478.7,2,145.64
+CA-2024-100174,2024-04-22,CG-10233,Consumer,South,Office Supplies,Binders,Expanding File Organizer,85.1,8,6.99
+CA-2024-100175,2025-04-11,CG-10414,Home Office,West,Technology,Printers,Epson EcoTank,1150.63,5,442.2
+CA-2024-100176,2026-05-13,CG-10484,Corporate,South,Office Supplies,Appliances,Mini Fridge 4L,750.03,6,126.3
+CA-2024-100177,2024-01-22,CG-10474,Home Office,West,Furniture,Tables,Conference Table,1441.32,4,142.11
+CA-2024-100178,2025-04-04,CG-10007,Consumer,Central,Technology,Laptops,Lenovo ThinkPad X1,3421.81,3,514.15
+CA-2024-100179,2025-04-26,CG-10430,Corporate,East,Technology,Accessories,Logitech MX Master 3S,419.73,9,146.36
+CA-2024-100180,2024-06-05,CG-10075,Corporate,Central,Furniture,Furnishings,Memory Foam Cushion,130.82,3,-1.6
+CA-2024-100181,2025-08-26,CG-10477,Consumer,Central,Technology,Accessories,Keychron K2 Keyboard,315.61,6,82.24
+CA-2024-100182,2025-05-21,CG-10257,Corporate,South,Furniture,Bookcases,Industrial Pipe Shelves,407.8,3,46.05
+CA-2024-100183,2025-06-07,CG-10274,Home Office,South,Office Supplies,Appliances,Air Purifier Home,1159.62,9,283.12
+CA-2024-100184,2025-08-13,CG-10027,Corporate,West,Office Supplies,Art,Faber-Castell Dual Markers,135.3,5,39.49
+CA-2024-100185,2025-07-11,CG-10015,Consumer,West,Furniture,Bookcases,Billy Bookcase,591.64,4,0.08
+CA-2024-100186,2026-04-10,CG-10214,Corporate,East,Technology,Laptops,HP Spectre x360,9235.89,8,2436.47
+CA-2024-100187,2024-03-12,CG-10277,Corporate,West,Furniture,Tables,Coffee Table Wood,2012.5,6,249.04
+CA-2024-100188,2026-03-11,CG-10102,Consumer,South,Office Supplies,Binders,Sheet Protectors Pack,74.33,8,5.63
+CA-2024-100189,2024-02-15,CG-10160,Home Office,South,Furniture,Tables,Conference Table,1356.88,4,195.32
+CA-2024-100190,2024-08-29,CG-10353,Corporate,East,Technology,Smartphones,iPhone 15 Pro,851.92,1,203.99
+CA-2024-100191,2024-04-12,CG-10194,Corporate,Central,Furniture,Tables,Solid Oak Dining Table,745.0,2,-29.58
+CA-2024-100192,2025-03-03,CG-10305,Home Office,East,Office Supplies,Art,Prismacolor Colored Pencils,244.63,9,15.41
+CA-2024-100193,2025-02-19,CG-10041,Corporate,South,Furniture,Furnishings,Memory Foam Cushion,154.86,4,23.8
+CA-2024-100194,2024-01-07,CG-10459,Corporate,West,Furniture,Tables,Coffee Table Wood,953.56,3,-8.58
+CA-2024-100195,2024-01-14,CG-10459,Corporate,West,Office Supplies,Appliances,Mini Fridge 4L,1160.31,9,121.6
+CA-2024-100196,2025-07-20,CG-10238,Consumer,South,Technology,Accessories,Logitech MX Master 3S,318.06,7,60.56
+CA-2024-100197,2025-12-23,CG-10150,Consumer,South,Technology,Accessories,Apple Pencil,155.41,3,26.12
+CA-2024-100198,2024-07-25,CG-10353,Home Office,South,Technology,Laptops,MacBook Air M3,9456.95,8,2236.41
+CA-2024-100199,2024-12-29,CG-10382,Corporate,East,Office Supplies,Appliances,Mini Fridge 4L,434.82,4,64.74
+CA-2024-100200,2026-01-09,CG-10066,Home Office,West,Furniture,Bookcases,Industrial Pipe Shelves,458.31,3,81.62
+CA-2024-100201,2024-09-24,CG-10131,Consumer,West,Technology,Accessories,Logitech MX Master 3S,158.28,3,39.78
+CA-2024-100202,2025-04-22,CG-10087,Corporate,South,Furniture,Tables,Solid Oak Dining Table,2407.39,7,-78.76
+CA-2024-100203,2025-07-06,CG-10318,Corporate,South,Technology,Accessories,Anker USB-C Hub,406.35,8,128.27
+CA-2024-100204,2026-01-12,CG-10326,Consumer,Central,Technology,Smartphones,OnePlus 12,1714.56,2,261.05
+CA-2024-100205,2025-03-24,CG-10424,Consumer,Central,Office Supplies,Art,Watercolor Paint Set,74.13,3,9.84
+CA-2024-100206,2025-08-27,CG-10266,Corporate,East,Technology,Smartphones,OnePlus 12,6549.95,8,2139.83
+CA-2024-100207,2025-07-29,CG-10374,Consumer,Central,Technology,Accessories,Logitech MX Master 3S,264.09,5,86.18
+CA-2024-100208,2026-04-03,CG-10156,Home Office,Central,Furniture,Furnishings,Area Rug 5x7,152.63,4,-5.45
+CA-2024-100209,2025-05-25,CG-10293,Corporate,East,Technology,Accessories,Apple Pencil,280.8,6,48.34
+CA-2024-100210,2024-06-09,CG-10497,Home Office,West,Furniture,Furnishings,LED Desk Lamp,87.44,2,-4.26
+CA-2024-100211,2024-08-04,CG-10306,Consumer,East,Office Supplies,Art,Sketchbook A4,48.43,2,8.87
+CA-2024-100212,2024-05-30,CG-10384,Corporate,East,Furniture,Tables,Conference Table,2284.57,7,-6.65
+CA-2024-100213,2026-02-14,CG-10157,Corporate,East,Office Supplies,Binders,Sheet Protectors Pack,20.65,2,6.08
+CA-2024-100214,2025-03-02,CG-10458,Corporate,West,Furniture,Chairs,Steelcase Gesture,3862.52,8,548.98
+CA-2024-100215,2026-04-19,CG-10345,Corporate,South,Technology,Smartphones,Google Pixel 8,4133.58,5,1216.5
+CA-2024-100216,2024-08-07,CG-10450,Corporate,South,Furniture,Bookcases,Billy Bookcase,147.21,1,24.69
+CA-2024-100217,2025-08-07,CG-10245,Consumer,Central,Technology,Accessories,Keychron K2 Keyboard,98.08,2,22.73
+CA-2024-100218,2025-09-05,CG-10019,Corporate,West,Furniture,Chairs,Herman Miller Aeron,3109.42,7,480.28
+CA-2024-100219,2024-12-09,CG-10310,Home Office,East,Technology,Accessories,Logitech MX Master 3S,354.44,7,86.87
+CA-2024-100220,2025-08-27,CG-10473,Consumer,East,Technology,Accessories,Keychron K2 Keyboard,274.39,6,82.55
+CA-2024-100221,2025-09-13,CG-10462,Corporate,West,Furniture,Chairs,Secretlab Titan,2413.5,5,192.53
+CA-2024-100222,2025-03-29,CG-10412,Consumer,East,Furniture,Chairs,Ergohuman Mesh,2204.47,5,209.52
+CA-2024-100223,2024-10-26,CG-10228,Home Office,Central,Office Supplies,Binders,Presentation Folder,20.86,2,3.76
+CA-2024-100224,2024-01-21,CG-10407,Home Office,Central,Office Supplies,Paper,Notebook Grid Journal,139.18,9,20.18
+CA-2024-100225,2024-11-19,CG-10277,Consumer,West,Office Supplies,Binders,Presentation Folder,38.05,4,4.61
+CA-2024-100226,2025-06-22,CG-10157,Home Office,South,Office Supplies,Appliances,Air Purifier Home,500.89,4,75.12
+CA-2024-100227,2025-08-11,CG-10132,Corporate,East,Furniture,Bookcases,Ladder Shelf,1055.28,7,134.3
+CA-2024-100228,2024-11-07,CG-10241,Corporate,East,Furniture,Furnishings,Desk Organizer,159.47,4,24.16
+CA-2024-100229,2025-01-19,CG-10172,Consumer,West,Office Supplies,Art,Faber-Castell Dual Markers,179.83,7,32.15
+CA-2024-100230,2024-08-07,CG-10393,Corporate,East,Office Supplies,Binders,Expanding File Organizer,96.12,9,26.43
+CA-2024-100231,2025-12-20,CG-10049,Corporate,Central,Technology,Printers,Epson EcoTank,2129.05,8,544.9
+CA-2024-100232,2024-07-20,CG-10345,Corporate,Central,Furniture,Chairs,Secretlab Titan,837.54,2,7.38
+CA-2024-100233,2024-04-17,CG-10226,Consumer,Central,Technology,Smartphones,Samsung Galaxy S24,4113.58,5,1241.37
+CA-2024-100234,2024-06-08,CG-10011,Corporate,East,Furniture,Chairs,Herman Miller Aeron,4047.38,9,797.12
+CA-2024-100235,2026-03-13,CG-10263,Consumer,West,Office Supplies,Binders,Presentation Folder,73.14,7,3.95
+CA-2024-100236,2024-10-06,CG-10188,Corporate,Central,Furniture,Tables,Solid Oak Dining Table,2583.59,7,41.92
+CA-2024-100237,2026-01-10,CG-10353,Home Office,East,Technology,Accessories,Anker USB-C Hub,460.54,9,120.02
+CA-2024-100238,2026-04-07,CG-10130,Consumer,South,Office Supplies,Appliances,Mini Fridge 4L,1032.98,8,219.73
+CA-2024-100239,2026-03-22,CG-10381,Corporate,Central,Furniture,Tables,Solid Oak Dining Table,2390.45,7,97.38
+CA-2024-100240,2026-03-13,CG-10354,Home Office,West,Furniture,Furnishings,Memory Foam Cushion,174.77,4,19.0
+CA-2024-100241,2024-10-29,CG-10311,Corporate,West,Furniture,Chairs,Secretlab Titan,432.08,1,84.39
+CA-2024-100242,2025-05-29,CG-10144,Corporate,East,Office Supplies,Appliances,Nespresso Coffee Machine,867.85,8,203.33
+CA-2024-100243,2024-09-04,CG-10364,Consumer,East,Furniture,Chairs,Ergohuman Mesh,2568.81,6,377.55
+CA-2024-100244,2026-03-10,CG-10161,Consumer,South,Furniture,Furnishings,Memory Foam Cushion,153.7,4,2.43
+CA-2024-100245,2025-07-31,CG-10361,Consumer,West,Office Supplies,Paper,Premium Copy Paper A4,14.42,1,2.15
+CA-2024-100246,2025-02-10,CG-10154,Corporate,Central,Furniture,Bookcases,Industrial Pipe Shelves,911.98,6,43.56
+CA-2024-100247,2024-01-12,CG-10239,Consumer,West,Furniture,Tables,Standing Desk 140x70,1086.6,3,90.32
+CA-2024-100248,2025-04-06,CG-10134,Home Office,South,Office Supplies,Appliances,Dyson Desk Fan,1041.67,9,58.05
+CA-2024-100249,2026-05-08,CG-10130,Home Office,West,Furniture,Furnishings,Memory Foam Cushion,365.41,9,25.52
+CA-2024-100250,2024-10-15,CG-10164,Home Office,West,Technology,Laptops,HP Spectre x360,7674.24,6,1760.34
+CA-2024-100251,2025-04-27,CG-10425,Corporate,East,Technology,Smartphones,Samsung Galaxy S24,6372.14,8,1762.07
+CA-2024-100252,2024-03-19,CG-10068,Consumer,South,Technology,Accessories,Anker USB-C Hub,197.58,4,34.86
+CA-2024-100253,2025-01-24,CG-10160,Consumer,Central,Furniture,Tables,Conference Table,2279.49,7,-79.01
+CA-2024-100254,2025-04-11,CG-10418,Corporate,East,Furniture,Tables,Coffee Table Wood,638.09,2,78.97
+CA-2024-100255,2025-04-01,CG-10471,Home Office,East,Office Supplies,Paper,Premium Copy Paper A4,42.1,3,9.38
+CA-2024-100256,2025-08-31,CG-10260,Home Office,South,Technology,Smartphones,Google Pixel 8,2991.2,4,939.03
+CA-2024-100257,2025-02-25,CG-10231,Corporate,Central,Technology,Printers,Canon imageCLASS,730.16,3,185.12
+CA-2024-100258,2025-06-09,CG-10455,Consumer,East,Furniture,Chairs,Steelcase Gesture,3097.18,7,217.84
+CA-2024-100259,2024-09-02,CG-10230,Home Office,East,Furniture,Bookcases,Industrial Pipe Shelves,1208.47,8,4.59
+CA-2024-100260,2024-07-31,CG-10474,Corporate,East,Technology,Smartphones,Samsung Galaxy S24,4367.66,5,1187.84
+CA-2024-100261,2025-05-11,CG-10188,Home Office,Central,Technology,Printers,Brother HL-L2350DW,1627.23,7,295.83
+CA-2024-100262,2025-06-29,CG-10052,Corporate,South,Office Supplies,Paper,Premium Copy Paper A4,64.31,4,9.52
+CA-2024-100263,2025-07-07,CG-10397,Consumer,East,Technology,Printers,HP LaserJet Pro,2334.66,9,605.61
+CA-2024-100264,2024-01-29,CG-10097,Corporate,West,Furniture,Furnishings,Desk Organizer,317.53,8,34.71
+CA-2024-100265,2026-03-12,CG-10264,Home Office,West,Technology,Accessories,Logitech MX Master 3S,351.29,7,65.88
+CA-2024-100266,2025-02-19,CG-10428,Consumer,Central,Technology,Printers,HP LaserJet Pro,1833.92,8,603.51
+CA-2024-100267,2025-09-12,CG-10435,Home Office,South,Technology,Smartphones,OnePlus 12,3910.08,5,1038.07
+CA-2024-100268,2024-08-15,CG-10139,Home Office,Central,Office Supplies,Art,Sketchbook A4,70.11,3,5.23
+CA-2024-100269,2024-12-15,CG-10352,Corporate,West,Office Supplies,Appliances,Air Purifier Home,115.09,1,27.89
+CA-2024-100270,2024-11-24,CG-10450,Home Office,West,Office Supplies,Paper,Notebook Grid Journal,63.3,4,13.35
+CA-2024-100271,2025-01-12,CG-10119,Corporate,Central,Furniture,Tables,Standing Desk 140x70,1341.99,4,261.68
+CA-2024-100272,2025-01-08,CG-10269,Consumer,South,Office Supplies,Appliances,Air Purifier Home,222.15,2,29.89
+CA-2024-100273,2025-02-05,CG-10183,Consumer,East,Office Supplies,Binders,Expanding File Organizer,83.95,9,9.94
+CA-2024-100274,2025-12-25,CG-10172,Home Office,West,Technology,Printers,HP LaserJet Pro,775.72,3,177.82
+CA-2024-100275,2024-02-08,CG-10497,Consumer,Central,Furniture,Chairs,Herman Miller Aeron,2465.28,5,337.86
+CA-2024-100276,2024-08-25,CG-10135,Home Office,South,Office Supplies,Appliances,Dyson Desk Fan,789.79,6,224.57
+CA-2024-100277,2026-03-07,CG-10269,Corporate,West,Technology,Smartphones,Google Pixel 8,3403.38,4,692.17
+CA-2024-100278,2025-02-10,CG-10088,Consumer,West,Office Supplies,Paper,Premium Copy Paper A4,15.03,1,1.87
+CA-2024-100279,2024-01-19,CG-10023,Consumer,West,Office Supplies,Appliances,Nespresso Coffee Machine,1136.4,9,102.3
+CA-2024-100280,2024-12-27,CG-10186,Consumer,South,Technology,Accessories,Logitech MX Master 3S,183.97,4,46.06
+CA-2024-100281,2026-05-23,CG-10354,Home Office,East,Furniture,Chairs,Ergohuman Mesh,3222.44,7,393.04
+CA-2024-100282,2024-04-21,CG-10013,Consumer,South,Furniture,Tables,Solid Oak Dining Table,2239.73,6,-105.81
+CA-2024-100283,2025-09-24,CG-10418,Consumer,East,Office Supplies,Appliances,Nespresso Coffee Machine,835.01,7,146.55
+CA-2024-100284,2025-11-28,CG-10132,Home Office,East,Furniture,Furnishings,Memory Foam Cushion,111.31,3,12.89
+CA-2024-100285,2026-04-01,CG-10488,Home Office,East,Furniture,Tables,Solid Oak Dining Table,1310.77,4,61.5
+CA-2024-100286,2024-09-29,CG-10119,Home Office,South,Technology,Laptops,Lenovo ThinkPad X1,8839.94,8,1824.21
+CA-2024-100287,2025-05-14,CG-10388,Corporate,South,Furniture,Tables,Solid Oak Dining Table,1001.66,3,156.52
+CA-2024-100288,2026-03-27,CG-10319,Corporate,Central,Furniture,Furnishings,LED Desk Lamp,226.07,6,35.33
+CA-2024-100289,2024-01-19,CG-10432,Consumer,South,Furniture,Bookcases,Billy Bookcase,994.53,7,42.62
+CA-2024-100290,2024-04-22,CG-10251,Home Office,Central,Office Supplies,Paper,Notebook Grid Journal,92.57,6,14.38
+CA-2024-100291,2024-09-16,CG-10148,Home Office,Central,Office Supplies,Binders,Sheet Protectors Pack,71.01,7,13.98
+CA-2024-100292,2025-05-19,CG-10061,Corporate,West,Office Supplies,Paper,Sticky Notes Pack,15.26,1,3.0
+CA-2024-100293,2025-12-10,CG-10337,Home Office,East,Office Supplies,Paper,Sticky Notes Pack,44.37,3,11.9
+CA-2024-100294,2024-12-14,CG-10320,Consumer,South,Technology,Smartphones,Samsung Galaxy S24,4164.82,5,1281.9
+CA-2024-100295,2025-09-29,CG-10231,Home Office,West,Office Supplies,Paper,Notebook Grid Journal,121.69,9,7.83
+CA-2024-100296,2025-11-16,CG-10316,Consumer,Central,Technology,Printers,HP LaserJet Pro,1822.82,8,402.02
+CA-2024-100297,2024-08-07,CG-10391,Home Office,Central,Furniture,Furnishings,Memory Foam Cushion,236.59,6,38.14
+CA-2024-100298,2025-08-04,CG-10044,Consumer,East,Office Supplies,Appliances,Dyson Desk Fan,1046.72,9,134.81
+CA-2024-100299,2025-06-02,CG-10070,Home Office,Central,Furniture,Furnishings,Desk Organizer,148.1,4,25.26
+CA-2024-100300,2025-03-01,CG-10154,Corporate,East,Technology,Laptops,MacBook Air M3,2229.58,2,738.64
+CA-2024-100301,2024-10-31,CG-10403,Home Office,East,Technology,Printers,Brother HL-L2350DW,2107.36,9,327.71
+CA-2024-100302,2025-09-20,CG-10196,Home Office,West,Technology,Accessories,Anker USB-C Hub,353.16,7,139.54
+CA-2024-100303,2025-07-26,CG-10354,Corporate,Central,Technology,Accessories,Anker USB-C Hub,50.44,1,8.6
+CA-2024-100304,2024-07-16,CG-10098,Consumer,West,Technology,Smartphones,Samsung Galaxy S24,5135.98,6,1629.42
+CA-2024-100305,2024-04-07,CG-10144,Home Office,East,Office Supplies,Binders,Expanding File Organizer,84.59,8,6.6
+CA-2024-100306,2025-07-24,CG-10138,Home Office,South,Office Supplies,Art,Faber-Castell Dual Markers,188.02,7,35.01
+CA-2024-100307,2024-03-08,CG-10366,Corporate,Central,Technology,Accessories,Anker USB-C Hub,214.82,4,45.05
+CA-2024-100308,2025-11-10,CG-10058,Corporate,East,Office Supplies,Binders,3-Ring Binder 2-inch,79.42,8,22.02
+CA-2024-100309,2024-04-06,CG-10042,Home Office,West,Office Supplies,Appliances,Nespresso Coffee Machine,1057.83,9,77.59
+CA-2024-100310,2025-12-09,CG-10307,Home Office,South,Furniture,Furnishings,Desk Organizer,365.59,9,39.72
+CA-2024-100311,2025-07-20,CG-10393,Home Office,Central,Furniture,Furnishings,Memory Foam Cushion,161.85,4,-1.37
+CA-2024-100312,2026-04-27,CG-10387,Consumer,Central,Office Supplies,Binders,Sheet Protectors Pack,80.11,8,15.98
+CA-2024-100313,2025-06-03,CG-10101,Home Office,East,Furniture,Tables,Solid Oak Dining Table,2249.89,6,-46.32
+CA-2024-100314,2026-03-24,CG-10375,Consumer,Central,Technology,Accessories,Logitech MX Master 3S,261.26,5,60.29
+CA-2024-100315,2024-04-11,CG-10223,Home Office,Central,Office Supplies,Paper,Premium Copy Paper A4,45.25,3,10.4
+CA-2024-100316,2025-10-27,CG-10382,Corporate,East,Office Supplies,Paper,Notebook Grid Journal,143.61,9,26.6
+CA-2024-100317,2024-07-29,CG-10060,Consumer,Central,Furniture,Bookcases,Corner Bookcase,1311.61,9,96.47
+CA-2024-100318,2024-05-10,CG-10076,Corporate,West,Technology,Printers,Brother HL-L2350DW,236.99,1,43.96
+CA-2024-100319,2024-02-10,CG-10307,Home Office,West,Furniture,Bookcases,Billy Bookcase,1075.39,7,40.97
+CA-2024-100320,2026-04-16,CG-10108,Home Office,West,Office Supplies,Art,Watercolor Paint Set,23.13,1,5.07
+CA-2024-100321,2024-03-06,CG-10483,Home Office,Central,Furniture,Chairs,Ergohuman Mesh,480.33,1,9.52
+CA-2024-100322,2024-07-09,CG-10067,Corporate,East,Office Supplies,Binders,Sheet Protectors Pack,45.33,5,5.71
+CA-2024-100323,2024-10-28,CG-10142,Consumer,Central,Technology,Accessories,Keychron K2 Keyboard,103.02,2,37.97
+CA-2024-100324,2024-08-06,CG-10407,Home Office,Central,Furniture,Furnishings,Memory Foam Cushion,226.88,6,10.3
+CA-2024-100325,2025-12-02,CG-10035,Home Office,West,Office Supplies,Binders,Sheet Protectors Pack,36.14,4,5.61
+CA-2024-100326,2024-09-26,CG-10154,Corporate,Central,Furniture,Furnishings,LED Desk Lamp,131.35,3,20.56
+CA-2024-100327,2024-10-01,CG-10201,Consumer,Central,Furniture,Bookcases,Billy Bookcase,1056.86,7,114.96
+CA-2024-100328,2025-02-01,CG-10120,Corporate,East,Technology,Printers,Brother HL-L2350DW,237.09,1,36.3
+CA-2024-100329,2025-01-10,CG-10308,Consumer,West,Office Supplies,Paper,Sticky Notes Pack,129.6,9,30.56
+CA-2024-100330,2025-12-08,CG-10068,Corporate,East,Technology,Laptops,Dell XPS 13,11856.3,9,3634.48
+CA-2024-100331,2024-01-16,CG-10477,Corporate,East,Furniture,Furnishings,Area Rug 5x7,81.17,2,9.31
+CA-2024-100332,2024-10-30,CG-10276,Consumer,Central,Technology,Smartphones,iPhone 15 Pro,7789.86,9,2471.72
+CA-2024-100333,2025-04-26,CG-10216,Consumer,South,Technology,Accessories,Apple Pencil,385.36,8,99.67
+CA-2024-100334,2025-07-12,CG-10015,Consumer,Central,Furniture,Furnishings,LED Desk Lamp,245.14,6,26.43
+CA-2024-100335,2026-02-26,CG-10157,Home Office,South,Office Supplies,Art,Sketchbook A4,97.69,4,16.79
+CA-2024-100336,2026-05-03,CG-10492,Corporate,South,Furniture,Bookcases,Ladder Shelf,1351.69,9,146.69
+CA-2024-100337,2024-09-18,CG-10214,Consumer,West,Technology,Smartphones,OnePlus 12,4363.82,6,807.33
+CA-2024-100338,2025-01-14,CG-10362,Consumer,East,Technology,Smartphones,iPhone 15 Pro,2254.13,3,682.31
+CA-2024-100339,2026-01-18,CG-10340,Consumer,East,Technology,Laptops,MacBook Air M3,1132.58,1,180.28
+CA-2024-100340,2026-06-10,CG-10353,Corporate,Central,Technology,Smartphones,iPhone 15 Pro,5214.48,6,1299.73
+CA-2024-100341,2025-07-02,CG-10305,Consumer,East,Technology,Accessories,Apple Pencil,355.23,7,55.92
+CA-2024-100342,2025-12-04,CG-10267,Corporate,Central,Office Supplies,Paper,Sticky Notes Pack,14.67,1,3.41
+CA-2024-100343,2025-08-06,CG-10456,Consumer,East,Technology,Printers,HP LaserJet Pro,266.19,1,103.49
+CA-2024-100344,2024-09-06,CG-10453,Consumer,Central,Furniture,Bookcases,Industrial Pipe Shelves,953.52,7,160.1
+CA-2024-100345,2025-10-19,CG-10450,Corporate,East,Office Supplies,Appliances,Dyson Desk Fan,554.52,5,85.8
+CA-2024-100346,2024-03-24,CG-10113,Consumer,South,Furniture,Bookcases,Ladder Shelf,1469.27,9,172.11
+CA-2024-100347,2024-04-14,CG-10202,Corporate,Central,Office Supplies,Paper,Cardstock Heavyweight,27.83,2,2.2
+CA-2024-100348,2025-07-04,CG-10028,Home Office,South,Furniture,Bookcases,Billy Bookcase,301.8,2,47.46
+CA-2024-100349,2024-12-15,CG-10296,Corporate,East,Technology,Laptops,HP Spectre x360,3563.17,3,609.65
+CA-2024-100350,2024-12-22,CG-10213,Corporate,East,Office Supplies,Art,Faber-Castell Dual Markers,186.09,7,12.44
+CA-2024-100351,2024-10-03,CG-10438,Home Office,West,Office Supplies,Paper,Sticky Notes Pack,129.77,9,32.09
+CA-2024-100352,2024-07-06,CG-10364,Corporate,South,Office Supplies,Art,Sketchbook A4,221.89,9,28.78
+CA-2024-100353,2025-07-13,CG-10160,Corporate,Central,Technology,Laptops,HP Spectre x360,1206.2,1,335.23
+CA-2024-100354,2025-10-29,CG-10421,Home Office,South,Technology,Printers,HP LaserJet Pro,272.33,1,63.98
+CA-2024-100355,2024-07-20,CG-10444,Corporate,South,Office Supplies,Art,Watercolor Paint Set,23.01,1,6.02
+CA-2024-100356,2025-01-26,CG-10418,Corporate,East,Office Supplies,Appliances,Mini Fridge 4L,239.31,2,13.61
+CA-2024-100357,2025-03-18,CG-10067,Home Office,East,Furniture,Bookcases,Industrial Pipe Shelves,976.61,6,52.29
+CA-2024-100358,2025-07-16,CG-10306,Corporate,Central,Technology,Accessories,Logitech MX Master 3S,266.77,5,64.72
+CA-2024-100359,2024-05-03,CG-10357,Home Office,Central,Furniture,Furnishings,Memory Foam Cushion,394.85,9,8.73
+CA-2024-100360,2025-03-06,CG-10126,Consumer,East,Furniture,Furnishings,LED Desk Lamp,199.12,5,16.54
+CA-2024-100361,2024-12-30,CG-10342,Consumer,Central,Office Supplies,Art,Watercolor Paint Set,47.59,2,4.7
+CA-2024-100362,2025-05-11,CG-10341,Corporate,Central,Technology,Printers,Canon imageCLASS,1765.69,7,337.8
+CA-2024-100363,2024-10-06,CG-10125,Home Office,East,Office Supplies,Binders,Sheet Protectors Pack,39.21,4,11.7
+CA-2024-100364,2026-02-02,CG-10338,Corporate,East,Furniture,Bookcases,Billy Bookcase,1027.98,7,-41.26
+CA-2024-100365,2025-10-18,CG-10101,Corporate,Central,Office Supplies,Appliances,Nespresso Coffee Machine,611.89,5,84.66
+CA-2024-100366,2025-07-12,CG-10140,Corporate,East,Furniture,Bookcases,Ladder Shelf,794.13,5,15.04
+CA-2024-100367,2025-07-11,CG-10012,Corporate,East,Office Supplies,Art,Prismacolor Colored Pencils,107.27,4,21.15
+CA-2024-100368,2026-01-31,CG-10228,Corporate,Central,Technology,Laptops,HP Spectre x360,8209.39,7,2280.72
+CA-2024-100369,2026-01-30,CG-10499,Corporate,East,Office Supplies,Paper,Cardstock Heavyweight,29.66,2,5.95
+CA-2024-100370,2026-01-20,CG-10260,Home Office,East,Office Supplies,Appliances,Nespresso Coffee Machine,984.85,9,50.02
+CA-2024-100371,2024-12-02,CG-10369,Consumer,South,Office Supplies,Art,Prismacolor Colored Pencils,74.22,3,13.18
+CA-2024-100372,2025-05-08,CG-10189,Home Office,Central,Furniture,Furnishings,Memory Foam Cushion,250.69,6,30.87
+CA-2024-100373,2026-03-20,CG-10320,Corporate,East,Furniture,Chairs,Ergohuman Mesh,1271.89,3,240.85
+CA-2024-100374,2024-10-29,CG-10163,Home Office,West,Furniture,Chairs,Ergohuman Mesh,2836.46,7,-110.51
+CA-2024-100375,2024-10-18,CG-10025,Consumer,East,Office Supplies,Paper,Premium Copy Paper A4,130.49,8,33.34
+CA-2024-100376,2024-07-19,CG-10127,Consumer,South,Office Supplies,Binders,Sheet Protectors Pack,78.39,8,18.09
+CA-2024-100377,2025-01-18,CG-10260,Corporate,Central,Furniture,Bookcases,Ladder Shelf,1106.64,8,168.27
+CA-2024-100378,2025-11-15,CG-10480,Corporate,East,Technology,Accessories,Apple Pencil,287.97,6,48.73
+CA-2024-100379,2025-01-09,CG-10162,Corporate,South,Furniture,Furnishings,Memory Foam Cushion,83.36,2,9.73
+CA-2024-100380,2025-05-22,CG-10290,Home Office,Central,Office Supplies,Binders,Expanding File Organizer,75.69,7,9.87
+CA-2024-100381,2025-07-18,CG-10295,Consumer,East,Technology,Laptops,MacBook Air M3,5657.55,5,1437.19
+CA-2024-100382,2024-10-07,CG-10214,Home Office,East,Office Supplies,Art,Sketchbook A4,102.5,4,6.96
+CA-2024-100383,2024-06-08,CG-10370,Corporate,West,Furniture,Furnishings,LED Desk Lamp,306.56,8,27.84
+CA-2024-100384,2024-09-16,CG-10205,Home Office,Central,Furniture,Furnishings,Area Rug 5x7,74.14,2,7.96
+CA-2024-100385,2024-03-15,CG-10361,Consumer,Central,Technology,Accessories,Logitech MX Master 3S,95.52,2,31.21
+CA-2024-100386,2024-12-08,CG-10088,Corporate,South,Technology,Laptops,MacBook Air M3,9898.67,9,3788.44
+CA-2024-100387,2025-09-24,CG-10065,Home Office,Central,Technology,Accessories,Anker USB-C Hub,211.56,4,78.91
+CA-2024-100388,2024-05-20,CG-10083,Consumer,West,Office Supplies,Paper,Premium Copy Paper A4,104.87,7,15.41
+CA-2024-100389,2025-12-29,CG-10120,Home Office,West,Office Supplies,Art,Faber-Castell Dual Markers,134.39,5,12.86
+CA-2024-100390,2025-06-19,CG-10364,Home Office,East,Office Supplies,Paper,Cardstock Heavyweight,124.34,9,30.52
+CA-2024-100391,2025-10-13,CG-10293,Corporate,East,Technology,Laptops,HP Spectre x360,8400.67,7,2168.9
+CA-2024-100392,2024-10-29,CG-10496,Corporate,South,Furniture,Bookcases,Corner Bookcase,1229.14,9,174.41
+CA-2024-100393,2024-07-28,CG-10229,Consumer,South,Office Supplies,Binders,Expanding File Organizer,92.83,9,15.6
+CA-2024-100394,2024-04-09,CG-10109,Home Office,East,Technology,Laptops,MacBook Air M3,10427.15,8,1891.81
+CA-2024-100395,2024-01-03,CG-10028,Corporate,South,Technology,Printers,Brother HL-L2350DW,1409.76,6,525.21
+CA-2024-100396,2024-09-08,CG-10235,Home Office,East,Technology,Smartphones,Samsung Galaxy S24,4815.23,6,1044.41
+CA-2024-100397,2024-02-22,CG-10074,Corporate,East,Technology,Laptops,HP Spectre x360,2169.28,2,392.84
+CA-2024-100398,2024-05-17,CG-10163,Consumer,Central,Office Supplies,Binders,3-Ring Binder 2-inch,57.2,6,13.23
+CA-2024-100399,2025-02-12,CG-10228,Corporate,South,Furniture,Tables,Standing Desk 140x70,1387.38,4,23.33
+CA-2024-100400,2025-04-09,CG-10104,Corporate,South,Office Supplies,Binders,3-Ring Binder 2-inch,83.16,9,9.68
+CA-2024-100401,2026-01-05,CG-10153,Consumer,Central,Furniture,Bookcases,Corner Bookcase,1315.37,9,-65.32
+CA-2024-100402,2025-07-08,CG-10373,Consumer,Central,Office Supplies,Art,Faber-Castell Dual Markers,211.33,8,51.8
+CA-2024-100403,2025-03-31,CG-10045,Corporate,Central,Office Supplies,Paper,Premium Copy Paper A4,30.62,2,5.15
+CA-2024-100404,2024-05-03,CG-10471,Corporate,South,Furniture,Furnishings,LED Desk Lamp,295.97,7,58.55
+CA-2024-100405,2025-03-09,CG-10331,Home Office,South,Furniture,Chairs,Herman Miller Aeron,2923.71,7,308.75
+CA-2024-100406,2025-01-28,CG-10301,Home Office,Central,Technology,Smartphones,OnePlus 12,6920.22,8,1321.56
+CA-2024-100407,2025-05-05,CG-10321,Consumer,Central,Furniture,Furnishings,Memory Foam Cushion,388.09,9,49.26
+CA-2024-100408,2024-08-29,CG-10282,Consumer,West,Technology,Printers,Brother HL-L2350DW,2226.45,9,408.71
+CA-2024-100409,2025-02-25,CG-10411,Corporate,Central,Technology,Laptops,MacBook Air M3,6145.09,5,2348.44
+CA-2024-100410,2025-03-21,CG-10210,Corporate,West,Furniture,Chairs,Secretlab Titan,1259.75,3,77.33
+CA-2024-100411,2025-03-03,CG-10493,Home Office,South,Technology,Smartphones,OnePlus 12,1713.21,2,360.62
+CA-2024-100412,2025-08-04,CG-10169,Home Office,South,Office Supplies,Binders,Presentation Folder,84.94,9,13.99
+CA-2024-100413,2024-09-30,CG-10019,Home Office,Central,Furniture,Tables,Solid Oak Dining Table,1969.85,6,291.83
+CA-2024-100414,2025-07-24,CG-10125,Corporate,East,Office Supplies,Art,Faber-Castell Dual Markers,54.67,2,8.1
+CA-2024-100415,2024-12-27,CG-10008,Corporate,South,Office Supplies,Binders,3-Ring Binder 2-inch,73.94,7,21.45
+CA-2024-100416,2026-01-23,CG-10342,Consumer,West,Technology,Smartphones,Samsung Galaxy S24,3108.5,4,1186.04
+CA-2024-100417,2024-09-11,CG-10171,Consumer,South,Furniture,Furnishings,Desk Organizer,80.23,2,12.2
+CA-2024-100418,2026-02-28,CG-10101,Home Office,East,Technology,Accessories,Keychron K2 Keyboard,191.56,4,47.79
+CA-2024-100419,2025-10-28,CG-10034,Home Office,East,Technology,Smartphones,Google Pixel 8,821.67,1,141.89
+CA-2024-100420,2025-08-28,CG-10163,Home Office,East,Office Supplies,Art,Prismacolor Colored Pencils,26.44,1,2.98
+CA-2024-100421,2025-11-23,CG-10091,Corporate,South,Technology,Laptops,MacBook Air M3,4417.73,4,1221.46
+CA-2024-100422,2025-12-15,CG-10041,Consumer,East,Furniture,Chairs,Herman Miller Aeron,2898.06,6,59.76
+CA-2024-100423,2026-01-02,CG-10068,Consumer,South,Office Supplies,Appliances,Nespresso Coffee Machine,602.0,5,144.3
+CA-2024-100424,2025-02-06,CG-10109,Home Office,Central,Office Supplies,Art,Prismacolor Colored Pencils,196.04,8,47.2
+CA-2024-100425,2026-03-01,CG-10362,Home Office,West,Technology,Smartphones,OnePlus 12,6905.8,9,2061.04
+CA-2024-100426,2025-07-11,CG-10412,Corporate,East,Office Supplies,Appliances,Dyson Desk Fan,360.5,3,54.92
+CA-2024-100427,2024-10-06,CG-10283,Home Office,East,Furniture,Chairs,Ergohuman Mesh,3711.35,8,-44.91
+CA-2024-100428,2025-03-08,CG-10471,Consumer,South,Office Supplies,Paper,Premium Copy Paper A4,78.98,5,3.95
+CA-2024-100429,2026-01-30,CG-10188,Corporate,West,Technology,Smartphones,Samsung Galaxy S24,6049.44,8,1367.47
+CA-2024-100430,2024-11-12,CG-10212,Home Office,South,Office Supplies,Binders,Sheet Protectors Pack,43.73,4,4.64
+CA-2024-100431,2025-05-25,CG-10420,Home Office,East,Technology,Smartphones,Google Pixel 8,1726.73,2,612.14
+CA-2024-100432,2024-04-21,CG-10411,Home Office,West,Technology,Laptops,HP Spectre x360,7064.28,6,1449.04
+CA-2024-100433,2024-01-22,CG-10213,Corporate,East,Technology,Printers,Canon imageCLASS,1765.57,7,577.92
+CA-2024-100434,2025-03-18,CG-10162,Home Office,West,Technology,Smartphones,Google Pixel 8,4574.71,6,1374.19
+CA-2024-100435,2025-03-11,CG-10111,Consumer,Central,Technology,Smartphones,Samsung Galaxy S24,802.22,1,222.39
+CA-2024-100436,2026-03-14,CG-10081,Consumer,Central,Furniture,Furnishings,Area Rug 5x7,277.86,7,50.08
+CA-2024-100437,2025-02-10,CG-10378,Home Office,East,Furniture,Chairs,Herman Miller Aeron,955.27,2,-1.14
+CA-2024-100438,2024-05-20,CG-10070,Corporate,South,Technology,Accessories,Logitech MX Master 3S,52.27,1,15.19
+CA-2024-100439,2024-07-01,CG-10192,Consumer,East,Office Supplies,Binders,Sheet Protectors Pack,42.29,4,9.88
+CA-2024-100440,2025-01-03,CG-10339,Home Office,South,Office Supplies,Appliances,Dyson Desk Fan,131.29,1,20.93
+CA-2024-100441,2026-06-18,CG-10216,Home Office,East,Office Supplies,Binders,3-Ring Binder 2-inch,10.93,1,0.69
+CA-2024-100442,2024-07-11,CG-10453,Home Office,South,Furniture,Furnishings,LED Desk Lamp,130.86,3,0.87
+CA-2024-100443,2025-07-08,CG-10458,Consumer,South,Office Supplies,Appliances,Air Purifier Home,809.18,7,205.61
+CA-2024-100444,2024-11-08,CG-10485,Home Office,West,Office Supplies,Art,Prismacolor Colored Pencils,189.21,7,10.04
+CA-2024-100445,2025-04-08,CG-10328,Consumer,East,Furniture,Chairs,Secretlab Titan,2183.83,5,230.01
+CA-2024-100446,2024-04-06,CG-10005,Consumer,South,Furniture,Chairs,Steelcase Gesture,3804.31,8,81.56
+CA-2024-100447,2026-05-29,CG-10489,Home Office,West,Technology,Accessories,Anker USB-C Hub,381.11,7,118.31
+CA-2024-100448,2025-11-24,CG-10391,Home Office,Central,Furniture,Bookcases,Ladder Shelf,918.2,6,181.43
+CA-2024-100449,2026-03-02,CG-10338,Home Office,West,Technology,Smartphones,OnePlus 12,736.5,1,211.34
+CA-2024-100450,2025-02-15,CG-10318,Consumer,East,Furniture,Tables,Conference Table,2963.8,9,236.88
+CA-2024-100451,2025-08-05,CG-10387,Corporate,West,Technology,Accessories,Keychron K2 Keyboard,95.75,2,30.08
+CA-2024-100452,2024-01-22,CG-10154,Home Office,Central,Office Supplies,Art,Faber-Castell Dual Markers,137.05,6,21.6
+CA-2024-100453,2024-05-27,CG-10108,Home Office,South,Office Supplies,Art,Prismacolor Colored Pencils,112.88,5,32.88
+CA-2024-100454,2025-12-19,CG-10283,Corporate,East,Technology,Printers,Brother HL-L2350DW,1443.87,6,314.44
+CA-2024-100455,2025-05-22,CG-10258,Consumer,South,Technology,Accessories,Anker USB-C Hub,418.93,9,161.78
+CA-2024-100456,2025-10-23,CG-10435,Consumer,Central,Furniture,Furnishings,Memory Foam Cushion,327.64,9,35.02
+CA-2024-100457,2024-10-27,CG-10068,Home Office,East,Technology,Printers,Canon imageCLASS,236.02,1,78.22
+CA-2024-100458,2024-02-15,CG-10106,Corporate,South,Furniture,Chairs,Steelcase Gesture,943.71,2,29.97
+CA-2024-100459,2026-01-25,CG-10341,Home Office,East,Office Supplies,Art,Sketchbook A4,222.23,9,66.46
+CA-2024-100460,2026-05-09,CG-10273,Home Office,East,Technology,Laptops,Dell XPS 13,4515.86,4,1415.72
+CA-2024-100461,2026-01-26,CG-10151,Home Office,South,Office Supplies,Appliances,Nespresso Coffee Machine,113.15,1,13.32
+CA-2024-100462,2026-03-12,CG-10296,Home Office,East,Furniture,Bookcases,Industrial Pipe Shelves,155.19,1,-4.61
+CA-2024-100463,2024-10-30,CG-10138,Corporate,West,Office Supplies,Art,Sketchbook A4,188.01,8,38.39
+CA-2024-100464,2026-04-12,CG-10376,Home Office,West,Office Supplies,Binders,Presentation Folder,10.84,1,2.13
+CA-2024-100465,2026-05-06,CG-10295,Consumer,South,Technology,Laptops,MacBook Air M3,9795.62,9,3397.55
+CA-2024-100466,2026-02-08,CG-10445,Corporate,Central,Office Supplies,Appliances,Dyson Desk Fan,948.97,8,201.5
+CA-2024-100467,2025-07-02,CG-10335,Corporate,West,Office Supplies,Binders,Expanding File Organizer,84.62,9,16.72
+CA-2024-100468,2024-05-14,CG-10061,Home Office,West,Office Supplies,Paper,Sticky Notes Pack,44.19,3,9.45
+CA-2024-100469,2025-01-19,CG-10102,Corporate,East,Technology,Smartphones,iPhone 15 Pro,4197.42,5,1385.74
+CA-2024-100470,2024-10-29,CG-10084,Home Office,Central,Technology,Smartphones,OnePlus 12,6468.33,8,1382.42
+CA-2024-100471,2024-03-01,CG-10319,Corporate,South,Technology,Smartphones,Google Pixel 8,6107.15,7,1414.94
+CA-2024-100472,2024-06-25,CG-10362,Corporate,Central,Technology,Smartphones,iPhone 15 Pro,6591.8,9,2354.71
+CA-2024-100473,2024-02-08,CG-10150,Consumer,West,Technology,Laptops,Lenovo ThinkPad X1,1162.75,1,308.66
+CA-2024-100474,2025-02-17,CG-10313,Home Office,West,Technology,Smartphones,Google Pixel 8,3928.87,5,1298.42
+CA-2024-100475,2025-01-06,CG-10495,Home Office,East,Technology,Accessories,Keychron K2 Keyboard,260.94,5,86.92
+CA-2024-100476,2024-01-18,CG-10094,Corporate,West,Technology,Laptops,MacBook Air M3,3413.91,3,814.45
+CA-2024-100477,2024-04-24,CG-10420,Corporate,East,Furniture,Furnishings,Area Rug 5x7,255.23,7,12.19
+CA-2024-100478,2024-05-26,CG-10118,Home Office,West,Office Supplies,Paper,Premium Copy Paper A4,14.79,1,2.74
+CA-2024-100479,2024-11-25,CG-10424,Home Office,West,Technology,Smartphones,Samsung Galaxy S24,1571.83,2,577.85
+CA-2024-100480,2024-04-02,CG-10432,Home Office,East,Technology,Smartphones,OnePlus 12,5199.98,7,1679.69
+CA-2024-100481,2024-03-11,CG-10269,Consumer,West,Technology,Accessories,Apple Pencil,54.51,1,18.76
+CA-2024-100482,2025-07-27,CG-10017,Home Office,East,Office Supplies,Paper,Sticky Notes Pack,70.83,5,16.2
+CA-2024-100483,2024-05-23,CG-10025,Corporate,South,Technology,Printers,Brother HL-L2350DW,248.25,1,91.49
+CA-2024-100484,2025-02-28,CG-10499,Home Office,West,Technology,Accessories,Anker USB-C Hub,159.62,3,40.09
+CA-2024-100485,2026-02-21,CG-10387,Home Office,East,Furniture,Tables,Standing Desk 140x70,2528.68,8,51.13
+CA-2024-100486,2024-07-12,CG-10224,Corporate,West,Office Supplies,Paper,Notebook Grid Journal,64.18,4,11.96
+CA-2024-100487,2024-02-18,CG-10173,Corporate,West,Technology,Smartphones,Samsung Galaxy S24,3518.2,4,1019.45
+CA-2024-100488,2026-01-02,CG-10323,Home Office,Central,Furniture,Tables,Conference Table,2558.48,8,108.46
+CA-2024-100489,2025-05-21,CG-10060,Home Office,West,Office Supplies,Art,Sketchbook A4,51.62,2,8.83
+CA-2024-100490,2024-12-13,CG-10159,Corporate,East,Office Supplies,Appliances,Mini Fridge 4L,505.59,4,99.06
+CA-2024-100491,2026-05-18,CG-10368,Consumer,West,Office Supplies,Appliances,Dyson Desk Fan,445.47,4,97.02
+CA-2024-100492,2025-12-04,CG-10044,Consumer,Central,Office Supplies,Appliances,Mini Fridge 4L,756.0,6,209.46
+CA-2024-100493,2025-12-27,CG-10479,Home Office,East,Furniture,Furnishings,Memory Foam Cushion,201.67,5,28.15
+CA-2024-100494,2026-04-23,CG-10170,Consumer,East,Office Supplies,Binders,Expanding File Organizer,81.42,8,7.84
+CA-2024-100495,2024-08-24,CG-10443,Corporate,West,Furniture,Furnishings,Memory Foam Cushion,40.68,1,-0.67
+CA-2024-100496,2025-01-05,CG-10346,Home Office,West,Furniture,Furnishings,LED Desk Lamp,241.6,6,26.38
+CA-2024-100497,2024-08-09,CG-10061,Consumer,West,Technology,Printers,Brother HL-L2350DW,1298.66,5,265.81
+CA-2024-100498,2026-05-17,CG-10391,Corporate,West,Office Supplies,Paper,Sticky Notes Pack,59.54,4,17.61
+CA-2024-100499,2024-12-05,CG-10357,Consumer,South,Technology,Smartphones,Google Pixel 8,4352.33,6,1609.48
+CA-2024-100500,2025-11-05,CG-10079,Consumer,South,Furniture,Tables,Conference Table,2070.17,6,0.55
+CA-2024-100501,2025-05-18,CG-10232,Home Office,East,Office Supplies,Appliances,Mini Fridge 4L,661.58,6,156.8
+CA-2024-100502,2024-06-30,CG-10381,Corporate,South,Office Supplies,Appliances,Air Purifier Home,395.83,3,43.69
+CA-2024-100503,2025-10-16,CG-10400,Consumer,East,Technology,Accessories,Keychron K2 Keyboard,264.19,5,77.02
+CA-2024-100504,2025-05-22,CG-10304,Consumer,Central,Furniture,Tables,Coffee Table Wood,2869.3,8,403.35
+CA-2024-100505,2025-11-25,CG-10207,Home Office,West,Office Supplies,Art,Sketchbook A4,134.11,5,26.38
+CA-2024-100506,2025-06-20,CG-10068,Consumer,East,Office Supplies,Art,Watercolor Paint Set,52.07,2,7.67
+CA-2024-100507,2024-10-02,CG-10048,Home Office,Central,Office Supplies,Binders,Presentation Folder,71.66,7,14.92
+CA-2024-100508,2025-07-16,CG-10149,Corporate,South,Furniture,Chairs,Steelcase Gesture,1958.38,4,148.84
+CA-2024-100509,2024-10-14,CG-10395,Consumer,West,Office Supplies,Art,Prismacolor Colored Pencils,46.1,2,12.97
+CA-2024-100510,2025-10-06,CG-10343,Consumer,Central,Office Supplies,Paper,Premium Copy Paper A4,85.96,6,7.65
+CA-2024-100511,2024-03-04,CG-10327,Consumer,Central,Furniture,Tables,Solid Oak Dining Table,373.62,1,-2.83
+CA-2024-100512,2025-02-07,CG-10434,Consumer,Central,Office Supplies,Art,Watercolor Paint Set,212.11,8,61.56
+CA-2024-100513,2025-10-04,CG-10156,Corporate,West,Technology,Smartphones,Samsung Galaxy S24,4267.03,5,1325.53
+CA-2024-100514,2025-03-13,CG-10026,Home Office,South,Office Supplies,Binders,Expanding File Organizer,73.06,8,7.87
+CA-2024-100515,2025-12-21,CG-10128,Home Office,South,Furniture,Tables,Coffee Table Wood,2450.77,7,475.56
+CA-2024-100516,2024-06-03,CG-10181,Home Office,South,Office Supplies,Paper,Sticky Notes Pack,40.77,3,11.18
+CA-2024-100517,2026-01-20,CG-10223,Home Office,East,Office Supplies,Art,Faber-Castell Dual Markers,96.95,4,15.4
+CA-2024-100518,2024-09-24,CG-10433,Consumer,South,Furniture,Tables,Standing Desk 140x70,1060.89,3,156.32
+CA-2024-100519,2024-03-11,CG-10364,Corporate,West,Office Supplies,Appliances,Dyson Desk Fan,783.7,6,53.84
+CA-2024-100520,2026-02-21,CG-10485,Home Office,East,Furniture,Chairs,Ergohuman Mesh,3556.61,8,69.68
+CA-2024-100521,2024-12-25,CG-10395,Corporate,South,Technology,Laptops,HP Spectre x360,8174.2,7,1948.93
+CA-2024-100522,2024-01-13,CG-10480,Consumer,West,Furniture,Furnishings,Area Rug 5x7,77.48,2,12.87
+CA-2024-100523,2026-06-13,CG-10376,Home Office,West,Furniture,Bookcases,Ladder Shelf,746.77,5,108.39
+CA-2024-100524,2024-05-07,CG-10238,Home Office,South,Furniture,Bookcases,Billy Bookcase,148.79,1,3.96
+CA-2024-100525,2026-04-04,CG-10439,Corporate,East,Furniture,Chairs,Steelcase Gesture,4110.17,9,480.08
+CA-2024-100526,2025-02-02,CG-10106,Home Office,Central,Office Supplies,Art,Watercolor Paint Set,26.33,1,7.51
+CA-2024-100527,2024-08-05,CG-10219,Consumer,West,Technology,Printers,HP LaserJet Pro,1601.47,6,384.91
+CA-2024-100528,2024-08-14,CG-10048,Corporate,South,Office Supplies,Art,Sketchbook A4,225.62,9,62.23
+CA-2024-100529,2026-05-26,CG-10337,Consumer,East,Furniture,Bookcases,Billy Bookcase,1353.48,9,226.57
+CA-2024-100530,2024-11-05,CG-10132,Home Office,South,Technology,Smartphones,OnePlus 12,4446.39,6,1617.04
+CA-2024-100531,2024-02-22,CG-10222,Home Office,South,Office Supplies,Paper,Cardstock Heavyweight,32.42,2,6.52
+CA-2024-100532,2025-02-25,CG-10200,Home Office,South,Furniture,Chairs,Steelcase Gesture,1468.5,3,254.78
+CA-2024-100533,2024-03-16,CG-10177,Home Office,Central,Technology,Accessories,Logitech MX Master 3S,206.91,4,42.44
+CA-2024-100534,2026-02-04,CG-10213,Corporate,South,Office Supplies,Art,Prismacolor Colored Pencils,90.01,4,24.09
+CA-2024-100535,2025-09-17,CG-10433,Consumer,East,Furniture,Furnishings,LED Desk Lamp,38.81,1,-1.03
+CA-2024-100536,2024-02-27,CG-10328,Corporate,Central,Technology,Accessories,Anker USB-C Hub,376.6,8,78.91
+CA-2024-100537,2025-11-29,CG-10269,Home Office,East,Technology,Printers,HP LaserJet Pro,1745.54,7,449.47
+CA-2024-100538,2024-10-12,CG-10359,Consumer,South,Furniture,Chairs,Steelcase Gesture,840.73,2,-35.63
+CA-2024-100539,2025-10-22,CG-10112,Home Office,East,Office Supplies,Appliances,Nespresso Coffee Machine,1073.16,9,261.19
+CA-2024-100540,2025-07-18,CG-10471,Corporate,East,Technology,Printers,HP LaserJet Pro,1648.92,6,575.48
+CA-2024-100541,2026-04-22,CG-10098,Consumer,South,Office Supplies,Appliances,Mini Fridge 4L,1103.4,9,132.7
+CA-2024-100542,2024-07-08,CG-10268,Consumer,Central,Furniture,Tables,Coffee Table Wood,2266.49,7,324.55
+CA-2024-100543,2025-02-19,CG-10221,Consumer,East,Office Supplies,Appliances,Dyson Desk Fan,657.53,6,36.03
+CA-2024-100544,2024-07-10,CG-10499,Corporate,South,Technology,Smartphones,Google Pixel 8,2325.64,3,366.35
+CA-2024-100545,2024-04-24,CG-10450,Home Office,South,Office Supplies,Art,Sketchbook A4,25.77,1,2.53
+CA-2024-100546,2024-01-28,CG-10450,Corporate,Central,Technology,Accessories,Keychron K2 Keyboard,194.02,4,73.38
+CA-2024-100547,2025-11-06,CG-10058,Consumer,South,Furniture,Furnishings,LED Desk Lamp,348.98,9,20.56
+CA-2024-100548,2024-03-23,CG-10186,Home Office,West,Office Supplies,Appliances,Mini Fridge 4L,263.6,2,48.83
+CA-2024-100549,2025-04-04,CG-10456,Corporate,South,Furniture,Furnishings,Area Rug 5x7,341.28,9,43.52
+CA-2024-100550,2024-10-13,CG-10472,Home Office,West,Technology,Smartphones,Google Pixel 8,1500.61,2,226.98
+CA-2024-100551,2025-09-21,CG-10490,Consumer,West,Furniture,Bookcases,Ladder Shelf,1276.18,8,177.72
+CA-2024-100552,2025-04-08,CG-10113,Home Office,Central,Technology,Smartphones,OnePlus 12,1713.96,2,409.97
+CA-2024-100553,2024-05-19,CG-10471,Home Office,South,Office Supplies,Appliances,Mini Fridge 4L,675.45,6,64.95
+CA-2024-100554,2025-01-12,CG-10149,Consumer,South,Technology,Printers,Epson EcoTank,1308.73,5,370.19
+CA-2024-100555,2024-10-20,CG-10253,Home Office,West,Furniture,Tables,Conference Table,2938.58,9,-61.28
+CA-2024-100556,2024-03-10,CG-10113,Home Office,South,Office Supplies,Art,Sketchbook A4,46.06,2,12.36
+CA-2024-100557,2026-05-21,CG-10151,Home Office,South,Furniture,Tables,Standing Desk 140x70,1263.03,4,197.84
+CA-2024-100558,2025-07-26,CG-10192,Consumer,West,Technology,Smartphones,Google Pixel 8,3694.97,5,1460.04
+CA-2024-100559,2026-05-10,CG-10197,Consumer,Central,Furniture,Chairs,Ergohuman Mesh,1392.85,3,115.71
+CA-2024-100560,2026-04-23,CG-10423,Corporate,East,Office Supplies,Appliances,Nespresso Coffee Machine,708.99,6,176.11
+CA-2024-100561,2025-09-06,CG-10223,Corporate,East,Office Supplies,Binders,Sheet Protectors Pack,36.22,4,6.55
+CA-2024-100562,2024-10-04,CG-10040,Consumer,Central,Technology,Smartphones,iPhone 15 Pro,5181.83,6,1742.62
+CA-2024-100563,2024-01-22,CG-10166,Home Office,East,Furniture,Bookcases,Billy Bookcase,151.72,1,-1.67
+CA-2024-100564,2024-06-14,CG-10337,Corporate,East,Furniture,Bookcases,Industrial Pipe Shelves,1274.02,8,198.63
+CA-2024-100565,2026-03-05,CG-10269,Consumer,Central,Technology,Printers,Canon imageCLASS,1553.76,6,262.81
+CA-2024-100566,2025-02-10,CG-10217,Corporate,West,Office Supplies,Paper,Cardstock Heavyweight,57.0,4,12.17
+CA-2024-100567,2026-01-23,CG-10146,Consumer,East,Furniture,Tables,Standing Desk 140x70,2409.66,7,-50.39
+CA-2024-100568,2024-01-19,CG-10063,Home Office,Central,Office Supplies,Paper,Sticky Notes Pack,42.58,3,9.38
+CA-2024-100569,2024-05-01,CG-10432,Consumer,East,Technology,Accessories,Apple Pencil,92.12,2,21.99
+CA-2024-100570,2024-05-20,CG-10454,Corporate,South,Furniture,Chairs,Ergohuman Mesh,1820.28,4,-77.75
+CA-2024-100571,2024-07-08,CG-10388,Consumer,West,Technology,Laptops,Lenovo ThinkPad X1,3406.59,3,938.88
+CA-2024-100572,2024-06-19,CG-10159,Consumer,Central,Technology,Laptops,HP Spectre x360,9129.63,7,3461.09
+CA-2024-100573,2024-05-04,CG-10313,Home Office,West,Furniture,Tables,Solid Oak Dining Table,724.84,2,41.4
+CA-2024-100574,2025-07-25,CG-10098,Home Office,West,Technology,Accessories,Logitech MX Master 3S,326.59,6,68.35
+CA-2024-100575,2025-09-11,CG-10004,Consumer,Central,Furniture,Furnishings,Memory Foam Cushion,75.99,2,6.6
+CA-2024-100576,2025-04-01,CG-10229,Corporate,South,Furniture,Furnishings,Desk Organizer,127.88,3,16.4
+CA-2024-100577,2024-04-05,CG-10388,Home Office,South,Technology,Smartphones,Google Pixel 8,4285.75,5,1521.9
+CA-2024-100578,2024-10-17,CG-10022,Consumer,South,Furniture,Furnishings,Area Rug 5x7,131.94,3,-0.29
+CA-2024-100579,2024-09-26,CG-10225,Corporate,East,Office Supplies,Paper,Premium Copy Paper A4,95.88,7,26.06
+CA-2024-100580,2024-03-09,CG-10047,Home Office,West,Technology,Printers,Epson EcoTank,1967.26,8,667.53
+CA-2024-100581,2025-12-18,CG-10490,Consumer,West,Furniture,Tables,Coffee Table Wood,2868.01,9,-28.95
+CA-2024-100582,2024-02-17,CG-10226,Corporate,Central,Office Supplies,Art,Faber-Castell Dual Markers,136.21,5,17.18
+CA-2024-100583,2025-12-21,CG-10448,Corporate,South,Furniture,Furnishings,LED Desk Lamp,72.81,2,-2.92
+CA-2024-100584,2024-08-28,CG-10243,Corporate,Central,Technology,Accessories,Anker USB-C Hub,316.9,6,72.39
+CA-2024-100585,2024-08-26,CG-10304,Corporate,South,Technology,Printers,Canon imageCLASS,1513.26,6,331.12
+CA-2024-100586,2024-10-09,CG-10079,Home Office,South,Office Supplies,Art,Watercolor Paint Set,176.75,7,11.07
+CA-2024-100587,2024-01-12,CG-10141,Corporate,Central,Technology,Accessories,Logitech MX Master 3S,47.26,1,16.75
+CA-2024-100588,2026-04-16,CG-10090,Corporate,East,Office Supplies,Appliances,Mini Fridge 4L,791.47,7,188.46
+CA-2024-100589,2024-06-28,CG-10124,Consumer,East,Technology,Accessories,Apple Pencil,207.75,4,59.87
+CA-2024-100590,2025-04-05,CG-10106,Consumer,South,Technology,Accessories,Apple Pencil,201.9,4,67.33
+CA-2024-100591,2026-04-10,CG-10164,Corporate,West,Furniture,Chairs,Steelcase Gesture,1830.54,4,62.94
+CA-2024-100592,2024-02-03,CG-10141,Home Office,West,Furniture,Chairs,Ergohuman Mesh,2612.15,6,73.08
+CA-2024-100593,2026-04-20,CG-10231,Home Office,Central,Furniture,Tables,Conference Table,2923.9,9,252.61
+CA-2024-100594,2024-02-19,CG-10338,Consumer,South,Office Supplies,Binders,Sheet Protectors Pack,45.82,5,2.69
+CA-2024-100595,2024-10-26,CG-10290,Consumer,West,Technology,Laptops,Lenovo ThinkPad X1,7757.03,7,1491.41
+CA-2024-100596,2024-06-07,CG-10384,Home Office,East,Technology,Smartphones,Google Pixel 8,2632.88,3,900.45
+CA-2024-100597,2024-07-05,CG-10372,Corporate,West,Furniture,Furnishings,Desk Organizer,40.01,1,4.45
+CA-2024-100598,2025-02-26,CG-10245,Home Office,Central,Technology,Accessories,Apple Pencil,263.98,5,40.67
+CA-2024-100599,2024-11-01,CG-10396,Home Office,East,Technology,Accessories,Keychron K2 Keyboard,51.52,1,17.79
+CA-2024-100600,2025-12-11,CG-10386,Corporate,South,Office Supplies,Binders,Sheet Protectors Pack,73.49,8,21.38
+CA-2024-100601,2024-07-13,CG-10012,Home Office,West,Office Supplies,Paper,Cardstock Heavyweight,31.59,2,1.62
+CA-2024-100602,2025-11-24,CG-10030,Corporate,South,Technology,Printers,HP LaserJet Pro,1929.53,8,608.35
+CA-2024-100603,2025-01-08,CG-10042,Home Office,East,Furniture,Furnishings,LED Desk Lamp,221.86,6,27.81
+CA-2024-100604,2024-10-09,CG-10041,Corporate,South,Furniture,Chairs,Steelcase Gesture,3331.0,8,-143.36
+CA-2024-100605,2025-06-05,CG-10352,Consumer,West,Office Supplies,Appliances,Dyson Desk Fan,124.15,1,28.69
+CA-2024-100606,2025-01-20,CG-10159,Consumer,West,Furniture,Chairs,Secretlab Titan,2284.6,5,207.85
+CA-2024-100607,2024-10-06,CG-10405,Corporate,West,Furniture,Chairs,Steelcase Gesture,3485.49,8,625.01
+CA-2024-100608,2024-11-27,CG-10150,Corporate,South,Technology,Printers,Epson EcoTank,1021.1,4,231.76
+CA-2024-100609,2024-06-12,CG-10148,Corporate,West,Office Supplies,Art,Sketchbook A4,129.05,5,26.9
+CA-2024-100610,2025-04-06,CG-10231,Home Office,West,Furniture,Furnishings,Desk Organizer,41.32,1,3.68
+CA-2024-100611,2025-12-11,CG-10046,Home Office,South,Technology,Smartphones,Samsung Galaxy S24,1541.84,2,575.98
+CA-2024-100612,2026-05-04,CG-10104,Home Office,West,Office Supplies,Art,Faber-Castell Dual Markers,130.3,5,18.13
+CA-2024-100613,2024-03-23,CG-10110,Corporate,West,Office Supplies,Appliances,Air Purifier Home,486.31,4,86.86
+CA-2024-100614,2024-11-21,CG-10409,Home Office,West,Furniture,Chairs,Herman Miller Aeron,3960.82,9,277.3
+CA-2024-100615,2026-05-04,CG-10096,Home Office,Central,Office Supplies,Binders,Expanding File Organizer,64.48,6,19.27
+CA-2024-100616,2025-07-11,CG-10451,Consumer,Central,Furniture,Chairs,Secretlab Titan,441.24,1,52.12
+CA-2024-100617,2024-11-21,CG-10008,Consumer,South,Office Supplies,Paper,Sticky Notes Pack,46.5,3,3.71
+CA-2024-100618,2024-07-30,CG-10109,Consumer,Central,Office Supplies,Binders,Sheet Protectors Pack,55.11,6,13.51
+CA-2024-100619,2024-07-06,CG-10441,Corporate,South,Office Supplies,Paper,Premium Copy Paper A4,85.19,6,9.07
+CA-2024-100620,2024-07-18,CG-10298,Corporate,South,Office Supplies,Binders,Sheet Protectors Pack,82.55,9,5.3
+CA-2024-100621,2025-07-04,CG-10435,Home Office,Central,Office Supplies,Binders,Sheet Protectors Pack,60.28,6,7.11
+CA-2024-100622,2026-06-02,CG-10230,Consumer,West,Technology,Accessories,Keychron K2 Keyboard,406.65,8,135.23
+CA-2024-100623,2025-01-10,CG-10263,Home Office,Central,Technology,Printers,HP LaserJet Pro,1516.94,6,363.54
+CA-2024-100624,2025-09-20,CG-10421,Corporate,East,Technology,Smartphones,iPhone 15 Pro,4610.9,6,1805.8
+CA-2024-100625,2024-09-16,CG-10075,Consumer,Central,Furniture,Tables,Coffee Table Wood,2121.2,6,312.88
+CA-2024-100626,2025-05-12,CG-10028,Home Office,Central,Technology,Laptops,MacBook Air M3,7152.09,6,1210.0
+CA-2024-100627,2026-02-20,CG-10334,Home Office,West,Technology,Accessories,Keychron K2 Keyboard,196.03,4,35.05
+CA-2024-100628,2024-08-04,CG-10435,Corporate,West,Office Supplies,Art,Faber-Castell Dual Markers,154.45,6,10.1
+CA-2024-100629,2024-03-27,CG-10217,Corporate,Central,Furniture,Chairs,Steelcase Gesture,418.63,1,29.03
+CA-2024-100630,2025-01-25,CG-10496,Consumer,West,Furniture,Bookcases,Corner Bookcase,138.8,1,6.65
+CA-2024-100631,2025-05-30,CG-10401,Home Office,West,Furniture,Furnishings,LED Desk Lamp,285.33,7,47.93
+CA-2024-100632,2024-10-17,CG-10008,Consumer,South,Office Supplies,Appliances,Dyson Desk Fan,439.61,4,84.17
+CA-2024-100633,2026-04-25,CG-10377,Corporate,South,Technology,Printers,Canon imageCLASS,1022.88,4,287.34
+CA-2024-100634,2024-02-08,CG-10489,Corporate,West,Furniture,Bookcases,Industrial Pipe Shelves,634.02,4,12.22
+CA-2024-100635,2025-03-30,CG-10253,Consumer,Central,Furniture,Tables,Coffee Table Wood,2193.27,6,-87.57
+CA-2024-100636,2025-08-20,CG-10019,Consumer,West,Office Supplies,Binders,3-Ring Binder 2-inch,97.11,9,8.48
+CA-2024-100637,2025-06-07,CG-10118,Corporate,Central,Office Supplies,Paper,Cardstock Heavyweight,67.69,5,7.22
+CA-2024-100638,2026-01-16,CG-10190,Consumer,Central,Furniture,Furnishings,Area Rug 5x7,184.66,5,-3.37
+CA-2024-100639,2024-05-14,CG-10171,Corporate,South,Furniture,Chairs,Steelcase Gesture,480.18,1,-0.37
+CA-2024-100640,2025-06-06,CG-10068,Home Office,West,Technology,Laptops,MacBook Air M3,9705.0,8,3459.67
+CA-2024-100641,2024-05-13,CG-10426,Consumer,Central,Technology,Smartphones,Google Pixel 8,5717.7,7,1172.83
+CA-2024-100642,2025-09-22,CG-10433,Consumer,West,Technology,Laptops,HP Spectre x360,6125.23,5,2088.23
+CA-2024-100643,2025-04-24,CG-10443,Corporate,Central,Office Supplies,Binders,Sheet Protectors Pack,69.19,7,6.29
+CA-2024-100644,2024-12-04,CG-10266,Consumer,Central,Office Supplies,Binders,Expanding File Organizer,60.14,6,10.27
+CA-2024-100645,2025-06-03,CG-10122,Home Office,South,Office Supplies,Paper,Sticky Notes Pack,121.77,8,23.32
+CA-2024-100646,2025-05-10,CG-10009,Corporate,East,Technology,Smartphones,Google Pixel 8,5089.35,7,999.14
+CA-2024-100647,2025-02-11,CG-10113,Consumer,South,Technology,Laptops,Lenovo ThinkPad X1,9209.5,8,1559.14
+CA-2024-100648,2024-01-12,CG-10345,Consumer,South,Furniture,Tables,Conference Table,2939.63,9,-103.54
+CA-2024-100649,2024-05-13,CG-10495,Consumer,Central,Technology,Laptops,Dell XPS 13,2482.75,2,477.85
+CA-2024-100650,2024-04-01,CG-10179,Home Office,South,Office Supplies,Paper,Notebook Grid Journal,60.96,4,3.39
+CA-2024-100651,2024-09-05,CG-10482,Home Office,West,Furniture,Furnishings,Desk Organizer,274.02,7,2.53
+CA-2024-100652,2025-06-20,CG-10148,Corporate,West,Office Supplies,Binders,Presentation Folder,64.57,7,8.59
+CA-2024-100653,2025-08-10,CG-10495,Consumer,West,Office Supplies,Paper,Sticky Notes Pack,49.43,3,5.45
+CA-2024-100654,2026-01-19,CG-10014,Corporate,East,Technology,Smartphones,Google Pixel 8,5725.75,7,882.73
+CA-2024-100655,2024-10-01,CG-10338,Home Office,South,Office Supplies,Paper,Sticky Notes Pack,64.4,4,4.18
+CA-2024-100656,2025-02-13,CG-10099,Corporate,Central,Office Supplies,Appliances,Air Purifier Home,705.99,6,127.01
+CA-2024-100657,2024-11-05,CG-10150,Home Office,South,Technology,Laptops,HP Spectre x360,9154.78,7,3386.36
+CA-2024-100658,2026-01-13,CG-10085,Consumer,East,Technology,Laptops,Lenovo ThinkPad X1,3721.84,3,1008.43
+CA-2024-100659,2024-12-17,CG-10158,Consumer,Central,Furniture,Bookcases,Ladder Shelf,154.68,1,-0.05
+CA-2024-100660,2026-05-08,CG-10301,Corporate,South,Office Supplies,Art,Sketchbook A4,72.82,3,17.84
+CA-2024-100661,2024-12-05,CG-10347,Corporate,Central,Technology,Smartphones,iPhone 15 Pro,7626.59,9,2545.42
+CA-2024-100662,2024-04-21,CG-10301,Consumer,East,Office Supplies,Appliances,Mini Fridge 4L,708.35,6,141.55
+CA-2024-100663,2025-06-20,CG-10058,Corporate,East,Furniture,Bookcases,Billy Bookcase,826.44,6,24.52
+CA-2024-100664,2026-04-13,CG-10168,Home Office,Central,Technology,Accessories,Logitech MX Master 3S,362.47,8,119.11
+CA-2024-100665,2026-06-02,CG-10381,Consumer,Central,Furniture,Chairs,Ergohuman Mesh,3663.28,9,605.97
+CA-2024-100666,2025-05-05,CG-10482,Consumer,South,Furniture,Chairs,Secretlab Titan,3105.69,7,426.92
+CA-2024-100667,2025-05-13,CG-10329,Consumer,West,Office Supplies,Paper,Cardstock Heavyweight,113.92,8,14.42
+CA-2024-100668,2026-06-11,CG-10045,Corporate,East,Furniture,Tables,Conference Table,2886.39,9,-80.97
+CA-2024-100669,2024-01-10,CG-10030,Consumer,South,Furniture,Furnishings,Desk Organizer,155.53,4,15.74
+CA-2024-100670,2025-05-30,CG-10191,Consumer,East,Technology,Laptops,HP Spectre x360,1084.83,1,204.43
+CA-2024-100671,2026-03-30,CG-10069,Home Office,East,Office Supplies,Binders,Sheet Protectors Pack,21.26,2,1.16
+CA-2024-100672,2025-09-12,CG-10330,Consumer,Central,Technology,Printers,Canon imageCLASS,2086.93,9,313.52
+CA-2024-100673,2025-04-29,CG-10298,Consumer,South,Technology,Printers,HP LaserJet Pro,1816.12,8,504.98
+CA-2024-100674,2026-01-27,CG-10312,Home Office,Central,Office Supplies,Paper,Sticky Notes Pack,48.48,3,4.26
+CA-2024-100675,2026-03-09,CG-10434,Home Office,East,Technology,Laptops,MacBook Air M3,8621.79,7,2858.36
+CA-2024-100676,2025-12-07,CG-10186,Home Office,West,Office Supplies,Binders,Expanding File Organizer,47.32,5,7.16
+CA-2024-100677,2025-04-11,CG-10382,Home Office,West,Technology,Printers,Canon imageCLASS,2170.68,9,740.85
+CA-2024-100678,2024-09-26,CG-10433,Home Office,West,Office Supplies,Binders,Sheet Protectors Pack,9.12,1,1.56
+CA-2024-100679,2024-08-19,CG-10179,Corporate,South,Office Supplies,Binders,3-Ring Binder 2-inch,75.0,7,18.09
+CA-2024-100680,2025-06-01,CG-10408,Corporate,Central,Furniture,Chairs,Steelcase Gesture,3688.56,9,432.81
+CA-2024-100681,2024-11-26,CG-10026,Home Office,Central,Furniture,Tables,Conference Table,982.2,3,-47.85
+CA-2024-100682,2025-08-24,CG-10176,Consumer,West,Office Supplies,Binders,Sheet Protectors Pack,85.94,8,10.52
+CA-2024-100683,2025-12-26,CG-10059,Home Office,East,Technology,Smartphones,iPhone 15 Pro,6627.49,8,1412.18
+CA-2024-100684,2025-01-13,CG-10387,Corporate,East,Office Supplies,Art,Faber-Castell Dual Markers,137.64,6,13.58
+CA-2024-100685,2024-05-02,CG-10331,Corporate,East,Technology,Laptops,Lenovo ThinkPad X1,4874.71,4,1106.41
+CA-2024-100686,2024-07-27,CG-10227,Consumer,South,Office Supplies,Appliances,Nespresso Coffee Machine,384.4,3,83.7
+CA-2024-100687,2024-09-09,CG-10317,Home Office,Central,Technology,Printers,Brother HL-L2350DW,922.52,4,232.42
+CA-2024-100688,2025-12-18,CG-10498,Home Office,Central,Furniture,Bookcases,Ladder Shelf,307.88,2,5.43
+CA-2024-100689,2025-01-21,CG-10190,Home Office,East,Technology,Laptops,HP Spectre x360,9394.79,8,1736.28
+CA-2024-100690,2024-08-09,CG-10372,Consumer,East,Technology,Laptops,Dell XPS 13,10090.65,9,1936.04
+CA-2024-100691,2025-04-21,CG-10415,Consumer,East,Furniture,Tables,Conference Table,2089.08,6,131.23
+CA-2024-100692,2025-08-23,CG-10056,Corporate,East,Technology,Smartphones,iPhone 15 Pro,4507.88,6,1600.58
+CA-2024-100693,2025-09-25,CG-10128,Consumer,Central,Technology,Printers,Epson EcoTank,1838.24,7,511.43
+CA-2024-100694,2025-04-26,CG-10350,Corporate,East,Office Supplies,Paper,Premium Copy Paper A4,81.31,5,11.08
+CA-2024-100695,2025-09-08,CG-10165,Consumer,East,Furniture,Chairs,Steelcase Gesture,4093.6,9,320.3
+CA-2024-100696,2025-12-26,CG-10278,Corporate,Central,Technology,Laptops,Lenovo ThinkPad X1,1253.77,1,479.19
+CA-2024-100697,2024-04-06,CG-10001,Consumer,West,Office Supplies,Art,Watercolor Paint Set,26.09,1,2.03
+CA-2024-100698,2024-08-15,CG-10188,Corporate,West,Furniture,Bookcases,Industrial Pipe Shelves,1089.35,8,52.24
+CA-2024-100699,2024-01-18,CG-10182,Consumer,East,Technology,Accessories,Apple Pencil,53.61,1,19.65
+CA-2024-100700,2025-05-13,CG-10286,Corporate,West,Furniture,Furnishings,Area Rug 5x7,279.06,7,54.9
+CA-2024-100701,2024-10-22,CG-10070,Corporate,West,Technology,Printers,Epson EcoTank,267.88,1,46.7
+CA-2024-100702,2025-04-18,CG-10334,Consumer,Central,Office Supplies,Appliances,Dyson Desk Fan,332.78,3,18.16
+CA-2024-100703,2025-06-15,CG-10472,Home Office,West,Technology,Laptops,MacBook Air M3,1136.06,1,189.78
+CA-2024-100704,2024-03-23,CG-10470,Home Office,East,Office Supplies,Appliances,Nespresso Coffee Machine,788.76,6,198.74
+CA-2024-100705,2025-05-13,CG-10425,Corporate,West,Technology,Accessories,Anker USB-C Hub,95.95,2,21.54
+CA-2024-100706,2025-02-01,CG-10471,Consumer,Central,Furniture,Furnishings,Memory Foam Cushion,123.24,3,-2.35
+CA-2024-100707,2025-04-26,CG-10291,Corporate,East,Technology,Printers,HP LaserJet Pro,1373.36,6,534.05
+CA-2024-100708,2024-08-06,CG-10277,Consumer,South,Office Supplies,Paper,Cardstock Heavyweight,113.09,8,8.92
+CA-2024-100709,2025-09-03,CG-10074,Home Office,East,Technology,Accessories,Apple Pencil,328.95,7,72.71
+CA-2024-100710,2026-04-26,CG-10162,Corporate,East,Furniture,Tables,Conference Table,2495.19,7,312.48
+CA-2024-100711,2025-03-09,CG-10125,Consumer,East,Furniture,Tables,Conference Table,3241.69,9,-35.84
+CA-2024-100712,2025-05-15,CG-10058,Corporate,Central,Furniture,Tables,Standing Desk 140x70,317.79,1,5.88
+CA-2024-100713,2025-01-25,CG-10335,Home Office,West,Technology,Accessories,Keychron K2 Keyboard,342.46,7,132.51
+CA-2024-100714,2026-04-08,CG-10130,Home Office,West,Technology,Printers,Canon imageCLASS,1464.48,6,503.5
+CA-2024-100715,2024-06-02,CG-10035,Home Office,Central,Office Supplies,Paper,Cardstock Heavyweight,16.31,1,4.56
+CA-2024-100716,2025-05-29,CG-10314,Home Office,West,Office Supplies,Art,Faber-Castell Dual Markers,25.31,1,5.51
+CA-2024-100717,2025-06-01,CG-10103,Corporate,Central,Furniture,Tables,Solid Oak Dining Table,1414.54,4,14.8
+CA-2024-100718,2024-04-06,CG-10074,Home Office,Central,Office Supplies,Binders,Sheet Protectors Pack,81.38,8,14.77
+CA-2024-100719,2025-07-27,CG-10155,Consumer,South,Furniture,Bookcases,Industrial Pipe Shelves,292.69,2,23.22
+CA-2024-100720,2024-01-13,CG-10271,Consumer,Central,Furniture,Furnishings,Area Rug 5x7,42.83,1,5.62
+CA-2024-100721,2024-06-24,CG-10427,Consumer,West,Technology,Smartphones,OnePlus 12,6025.03,8,1723.12
+CA-2024-100722,2025-12-28,CG-10229,Consumer,West,Technology,Printers,Epson EcoTank,1923.07,8,733.68
+CA-2024-100723,2024-04-26,CG-10306,Corporate,South,Furniture,Bookcases,Billy Bookcase,741.57,5,15.27
+CA-2024-100724,2025-08-08,CG-10365,Consumer,West,Furniture,Furnishings,Desk Organizer,203.97,5,0.06
+CA-2024-100725,2024-01-14,CG-10433,Consumer,Central,Furniture,Bookcases,Corner Bookcase,1223.38,8,208.25
+CA-2024-100726,2024-09-21,CG-10205,Home Office,Central,Office Supplies,Appliances,Mini Fridge 4L,880.98,7,246.5
+CA-2024-100727,2025-12-29,CG-10154,Corporate,West,Technology,Laptops,HP Spectre x360,5628.4,5,2134.88
+CA-2024-100728,2026-02-25,CG-10273,Consumer,South,Technology,Printers,Canon imageCLASS,740.05,3,267.99
+CA-2024-100729,2024-12-20,CG-10200,Consumer,West,Office Supplies,Binders,Presentation Folder,42.44,4,11.09
+CA-2024-100730,2026-04-09,CG-10129,Consumer,East,Furniture,Tables,Conference Table,2939.42,8,115.36
+CA-2024-100731,2024-05-27,CG-10336,Home Office,East,Furniture,Bookcases,Industrial Pipe Shelves,1046.78,7,-45.31
+CA-2024-100732,2025-12-24,CG-10063,Home Office,South,Technology,Laptops,Lenovo ThinkPad X1,2365.01,2,635.66
+CA-2024-100733,2024-05-19,CG-10218,Consumer,East,Furniture,Furnishings,Memory Foam Cushion,82.67,2,6.43
+CA-2024-100734,2026-03-26,CG-10484,Corporate,West,Technology,Accessories,Apple Pencil,342.14,7,63.16
+CA-2024-100735,2024-05-09,CG-10084,Home Office,West,Office Supplies,Art,Sketchbook A4,210.79,8,61.94
+CA-2024-100736,2026-02-22,CG-10339,Corporate,South,Technology,Laptops,Dell XPS 13,4434.61,4,1028.66
+CA-2024-100737,2024-05-02,CG-10246,Corporate,East,Office Supplies,Appliances,Nespresso Coffee Machine,348.48,3,93.19
+CA-2024-100738,2025-09-10,CG-10357,Home Office,Central,Technology,Accessories,Apple Pencil,139.96,3,45.72
+CA-2024-100739,2024-10-19,CG-10009,Home Office,Central,Technology,Laptops,MacBook Air M3,6297.62,5,2261.68
+CA-2024-100740,2025-02-25,CG-10328,Corporate,South,Technology,Accessories,Apple Pencil,365.35,7,139.76
+CA-2024-100741,2024-12-29,CG-10119,Corporate,West,Technology,Laptops,Dell XPS 13,1109.11,1,250.32
+CA-2024-100742,2026-06-01,CG-10257,Home Office,South,Furniture,Chairs,Steelcase Gesture,2302.74,5,443.17
+CA-2024-100743,2024-07-15,CG-10019,Corporate,South,Technology,Laptops,Dell XPS 13,6756.51,6,2139.59
+CA-2024-100744,2025-03-22,CG-10441,Home Office,South,Technology,Laptops,HP Spectre x360,6273.61,5,2216.38
+CA-2024-100745,2024-04-21,CG-10008,Consumer,West,Technology,Laptops,HP Spectre x360,7559.93,6,2655.65
+CA-2024-100746,2024-08-23,CG-10306,Corporate,Central,Office Supplies,Art,Faber-Castell Dual Markers,26.12,1,6.77
+CA-2024-100747,2025-12-01,CG-10044,Corporate,South,Furniture,Bookcases,Industrial Pipe Shelves,909.51,6,122.93
+CA-2024-100748,2025-07-16,CG-10266,Consumer,South,Furniture,Chairs,Herman Miller Aeron,3139.6,7,179.86
+CA-2024-100749,2026-01-01,CG-10313,Corporate,Central,Furniture,Tables,Standing Desk 140x70,1365.84,4,266.74
+CA-2024-100750,2024-01-25,CG-10331,Home Office,West,Technology,Printers,Brother HL-L2350DW,1616.29,7,260.69
+CA-2024-100751,2024-08-19,CG-10289,Consumer,West,Furniture,Bookcases,Billy Bookcase,680.99,5,42.4
+CA-2024-100752,2026-05-31,CG-10246,Corporate,West,Furniture,Furnishings,Desk Organizer,183.98,5,26.06
+CA-2024-100753,2024-05-18,CG-10194,Corporate,West,Technology,Accessories,Logitech MX Master 3S,401.38,8,145.32
+CA-2024-100754,2024-07-28,CG-10229,Corporate,Central,Furniture,Bookcases,Ladder Shelf,840.56,6,-21.93
+CA-2024-100755,2025-06-29,CG-10309,Consumer,South,Furniture,Chairs,Ergohuman Mesh,2099.07,5,-71.43
+CA-2024-100756,2024-12-04,CG-10285,Home Office,West,Office Supplies,Binders,Presentation Folder,18.06,2,5.25
+CA-2024-100757,2025-08-11,CG-10485,Corporate,South,Furniture,Bookcases,Billy Bookcase,1140.84,7,107.14
+CA-2024-100758,2024-01-16,CG-10151,Corporate,South,Technology,Printers,Canon imageCLASS,1259.34,5,249.34
+CA-2024-100759,2026-03-30,CG-10333,Consumer,East,Furniture,Tables,Coffee Table Wood,3028.94,8,424.35
+CA-2024-100760,2025-02-19,CG-10355,Home Office,Central,Technology,Laptops,MacBook Air M3,4536.76,4,1379.88
+CA-2024-100761,2025-02-24,CG-10151,Consumer,East,Technology,Smartphones,iPhone 15 Pro,5274.19,7,963.01
+CA-2024-100762,2024-05-23,CG-10478,Consumer,Central,Office Supplies,Paper,Cardstock Heavyweight,121.74,9,17.72
+CA-2024-100763,2024-09-12,CG-10496,Consumer,South,Technology,Printers,HP LaserJet Pro,1540.37,6,470.27
+CA-2024-100764,2024-04-08,CG-10197,Corporate,West,Furniture,Chairs,Secretlab Titan,2578.81,6,85.21
+CA-2024-100765,2025-07-21,CG-10105,Consumer,South,Office Supplies,Binders,Sheet Protectors Pack,85.24,9,10.87
+CA-2024-100766,2024-08-08,CG-10083,Corporate,Central,Furniture,Furnishings,Memory Foam Cushion,173.39,4,-6.63
+CA-2024-100767,2026-03-14,CG-10281,Home Office,South,Furniture,Furnishings,LED Desk Lamp,123.37,3,20.06
+CA-2024-100768,2025-05-24,CG-10063,Consumer,Central,Furniture,Chairs,Steelcase Gesture,1796.12,4,-29.93
+CA-2024-100769,2025-03-09,CG-10207,Corporate,South,Technology,Laptops,Dell XPS 13,1120.32,1,267.42
+CA-2024-100770,2025-01-02,CG-10251,Home Office,South,Office Supplies,Binders,Presentation Folder,55.82,6,11.13
+CA-2024-100771,2024-10-20,CG-10407,Corporate,South,Technology,Accessories,Logitech MX Master 3S,200.19,4,30.4
+CA-2024-100772,2025-04-16,CG-10232,Home Office,West,Office Supplies,Art,Watercolor Paint Set,192.43,8,34.37
+CA-2024-100773,2025-12-28,CG-10177,Corporate,South,Technology,Accessories,Logitech MX Master 3S,217.56,4,48.68
+CA-2024-100774,2025-02-23,CG-10195,Corporate,East,Furniture,Tables,Standing Desk 140x70,697.28,2,-22.88
+CA-2024-100775,2024-11-06,CG-10469,Home Office,South,Office Supplies,Binders,Sheet Protectors Pack,60.69,6,3.86
+CA-2024-100776,2025-10-29,CG-10016,Consumer,East,Office Supplies,Paper,Cardstock Heavyweight,80.37,5,10.14
+CA-2024-100777,2025-02-05,CG-10206,Corporate,South,Office Supplies,Paper,Notebook Grid Journal,94.7,7,6.52
+CA-2024-100778,2025-05-21,CG-10034,Corporate,East,Office Supplies,Binders,Expanding File Organizer,84.22,9,22.97
+CA-2024-100779,2025-01-28,CG-10010,Corporate,Central,Office Supplies,Paper,Notebook Grid Journal,15.66,1,1.89
+CA-2024-100780,2024-03-25,CG-10030,Consumer,East,Technology,Smartphones,iPhone 15 Pro,6751.86,9,1712.29
+CA-2024-100781,2024-10-22,CG-10166,Home Office,Central,Office Supplies,Appliances,Dyson Desk Fan,110.69,1,22.4
+CA-2024-100782,2025-03-21,CG-10221,Home Office,East,Furniture,Furnishings,Memory Foam Cushion,259.63,6,37.98
+CA-2024-100783,2024-08-06,CG-10021,Home Office,South,Furniture,Bookcases,Corner Bookcase,605.68,4,104.55
+CA-2024-100784,2025-05-31,CG-10120,Consumer,West,Office Supplies,Binders,3-Ring Binder 2-inch,29.43,3,8.82
+CA-2024-100785,2025-01-21,CG-10426,Consumer,Central,Technology,Printers,Canon imageCLASS,2222.8,9,617.08
+CA-2024-100786,2024-02-24,CG-10468,Consumer,West,Technology,Printers,Canon imageCLASS,1712.52,7,367.64
+CA-2024-100787,2025-05-11,CG-10087,Consumer,East,Technology,Laptops,Lenovo ThinkPad X1,3729.39,3,1091.02
+CA-2024-100788,2025-07-07,CG-10042,Home Office,South,Technology,Smartphones,Google Pixel 8,1583.98,2,511.99
+CA-2024-100789,2025-06-12,CG-10325,Home Office,West,Technology,Laptops,Lenovo ThinkPad X1,8455.98,7,2125.93
+CA-2024-100790,2025-03-04,CG-10388,Corporate,East,Technology,Laptops,HP Spectre x360,4899.12,4,1013.21
+CA-2024-100791,2024-11-02,CG-10152,Corporate,East,Furniture,Tables,Standing Desk 140x70,1073.38,3,45.88
+CA-2024-100792,2024-12-09,CG-10203,Home Office,Central,Technology,Smartphones,Google Pixel 8,7605.76,9,2061.49
+CA-2024-100793,2025-02-22,CG-10214,Home Office,Central,Technology,Printers,Brother HL-L2350DW,234.38,1,79.14
+CA-2024-100794,2025-06-05,CG-10047,Home Office,Central,Furniture,Bookcases,Corner Bookcase,890.19,6,170.69
+CA-2024-100795,2024-01-27,CG-10220,Corporate,Central,Office Supplies,Paper,Premium Copy Paper A4,32.21,2,6.31
+CA-2024-100796,2026-02-04,CG-10162,Home Office,South,Furniture,Furnishings,Memory Foam Cushion,386.43,9,4.25
+CA-2024-100797,2024-09-11,CG-10179,Home Office,West,Technology,Laptops,HP Spectre x360,5123.95,4,1182.34
+CA-2024-100798,2025-02-15,CG-10204,Corporate,Central,Furniture,Tables,Coffee Table Wood,2263.57,7,17.16
+CA-2024-100799,2024-11-06,CG-10068,Home Office,South,Technology,Smartphones,Google Pixel 8,6549.0,9,2535.31
+CA-2024-100800,2025-09-11,CG-10178,Corporate,West,Office Supplies,Binders,Presentation Folder,9.48,1,2.09
+CA-2024-100801,2025-04-23,CG-10499,Home Office,Central,Office Supplies,Art,Prismacolor Colored Pencils,149.76,6,44.42
+CA-2024-100802,2024-06-27,CG-10382,Corporate,South,Office Supplies,Binders,Presentation Folder,19.67,2,2.51
+CA-2024-100803,2025-05-29,CG-10214,Corporate,West,Office Supplies,Art,Faber-Castell Dual Markers,25.6,1,4.77
+CA-2024-100804,2024-01-04,CG-10138,Home Office,South,Technology,Printers,Epson EcoTank,736.67,3,240.16
+CA-2024-100805,2025-12-31,CG-10205,Home Office,East,Furniture,Furnishings,Desk Organizer,127.2,3,1.32
+CA-2024-100806,2024-06-16,CG-10176,Corporate,Central,Office Supplies,Appliances,Air Purifier Home,1139.99,9,301.62
+CA-2024-100807,2026-04-25,CG-10141,Home Office,West,Technology,Printers,Brother HL-L2350DW,228.05,1,74.21
+CA-2024-100808,2026-01-30,CG-10077,Corporate,South,Office Supplies,Art,Prismacolor Colored Pencils,144.12,6,36.45
+CA-2024-100809,2024-08-14,CG-10444,Corporate,South,Technology,Printers,Canon imageCLASS,1593.4,7,280.6
+CA-2024-100810,2025-05-07,CG-10268,Consumer,South,Furniture,Chairs,Herman Miller Aeron,3550.47,8,327.8
+CA-2024-100811,2025-06-30,CG-10259,Consumer,West,Office Supplies,Binders,Sheet Protectors Pack,50.69,5,10.54
+CA-2024-100812,2024-06-10,CG-10067,Home Office,Central,Technology,Accessories,Logitech MX Master 3S,108.59,2,19.67
+CA-2024-100813,2025-06-15,CG-10441,Corporate,West,Technology,Printers,Canon imageCLASS,1899.71,7,697.05
+CA-2024-100814,2026-06-11,CG-10407,Home Office,West,Furniture,Tables,Solid Oak Dining Table,2153.93,6,128.51
+CA-2024-100815,2025-01-03,CG-10349,Consumer,East,Technology,Laptops,Dell XPS 13,5441.25,5,1685.38
+CA-2024-100816,2025-01-07,CG-10293,Corporate,Central,Office Supplies,Appliances,Dyson Desk Fan,226.58,2,17.18
+CA-2024-100817,2024-12-23,CG-10163,Corporate,South,Furniture,Tables,Standing Desk 140x70,3003.3,9,533.59
+CA-2024-100818,2024-04-01,CG-10181,Home Office,East,Technology,Accessories,Anker USB-C Hub,324.5,7,69.77
+CA-2024-100819,2025-07-03,CG-10453,Home Office,South,Furniture,Chairs,Secretlab Titan,1413.7,3,26.54
+CA-2024-100820,2025-09-28,CG-10179,Home Office,South,Furniture,Bookcases,Corner Bookcase,618.51,4,123.42
+CA-2024-100821,2024-07-21,CG-10411,Consumer,East,Office Supplies,Art,Prismacolor Colored Pencils,45.65,2,11.66
+CA-2024-100822,2024-12-03,CG-10123,Consumer,Central,Office Supplies,Art,Watercolor Paint Set,184.38,7,43.87
+CA-2024-100823,2025-08-18,CG-10451,Home Office,Central,Furniture,Tables,Solid Oak Dining Table,1875.42,5,123.6
+CA-2024-100824,2024-08-17,CG-10189,Home Office,West,Furniture,Furnishings,Desk Organizer,260.71,6,9.01
+CA-2024-100825,2025-11-19,CG-10387,Corporate,East,Furniture,Tables,Standing Desk 140x70,1806.78,5,232.77
+CA-2024-100826,2024-08-23,CG-10026,Consumer,West,Office Supplies,Art,Sketchbook A4,22.56,1,1.92
+CA-2024-100827,2024-02-16,CG-10351,Consumer,South,Office Supplies,Art,Faber-Castell Dual Markers,51.71,2,13.2
+CA-2024-100828,2025-11-28,CG-10318,Home Office,West,Furniture,Chairs,Secretlab Titan,3415.09,8,299.31
+CA-2024-100829,2026-04-11,CG-10486,Consumer,South,Office Supplies,Binders,Sheet Protectors Pack,52.6,5,3.27
+CA-2024-100830,2024-02-27,CG-10302,Home Office,West,Technology,Smartphones,OnePlus 12,6611.55,9,2242.38
+CA-2024-100831,2026-03-07,CG-10080,Consumer,West,Technology,Laptops,Lenovo ThinkPad X1,8226.27,7,1490.74
+CA-2024-100832,2025-09-05,CG-10412,Corporate,Central,Furniture,Chairs,Herman Miller Aeron,3928.19,9,389.23
+CA-2024-100833,2024-08-03,CG-10461,Corporate,East,Office Supplies,Paper,Sticky Notes Pack,125.8,8,27.53
+CA-2024-100834,2025-10-08,CG-10042,Consumer,Central,Furniture,Tables,Solid Oak Dining Table,3313.32,9,347.69
+CA-2024-100835,2025-08-21,CG-10330,Corporate,South,Technology,Laptops,MacBook Air M3,3673.62,3,847.07
+CA-2024-100836,2025-07-18,CG-10066,Corporate,West,Furniture,Bookcases,Industrial Pipe Shelves,944.55,6,153.69
+CA-2024-100837,2025-01-02,CG-10212,Consumer,East,Technology,Accessories,Logitech MX Master 3S,226.67,5,66.86
+CA-2024-100838,2025-05-09,CG-10259,Corporate,Central,Office Supplies,Appliances,Dyson Desk Fan,108.35,1,30.37
+CA-2024-100839,2025-06-19,CG-10028,Home Office,East,Office Supplies,Binders,Sheet Protectors Pack,87.31,9,22.54
+CA-2024-100840,2025-12-30,CG-10115,Home Office,East,Office Supplies,Paper,Cardstock Heavyweight,32.9,2,9.1
+CA-2024-100841,2024-06-26,CG-10215,Home Office,Central,Office Supplies,Art,Sketchbook A4,188.26,7,18.67
+CA-2024-100842,2024-06-24,CG-10079,Corporate,East,Office Supplies,Art,Sketchbook A4,100.91,4,22.3
+CA-2024-100843,2026-03-10,CG-10028,Consumer,East,Office Supplies,Appliances,Dyson Desk Fan,696.34,6,134.84
+CA-2024-100844,2025-08-14,CG-10314,Home Office,East,Technology,Printers,Canon imageCLASS,1485.71,6,495.35
+CA-2024-100845,2024-12-22,CG-10181,Consumer,West,Furniture,Furnishings,LED Desk Lamp,80.6,2,9.61
+CA-2024-100846,2025-01-18,CG-10300,Home Office,Central,Office Supplies,Paper,Cardstock Heavyweight,73.96,5,13.14
+CA-2024-100847,2024-08-30,CG-10073,Home Office,West,Technology,Smartphones,Samsung Galaxy S24,2884.38,4,769.42
+CA-2024-100848,2026-05-14,CG-10099,Corporate,Central,Furniture,Bookcases,Ladder Shelf,573.0,4,3.38
+CA-2024-100849,2024-05-02,CG-10229,Corporate,South,Technology,Accessories,Anker USB-C Hub,320.48,7,94.02
+CA-2024-100850,2025-05-20,CG-10106,Corporate,Central,Technology,Smartphones,iPhone 15 Pro,7378.72,9,1981.33
+CA-2024-100851,2025-10-19,CG-10009,Corporate,East,Technology,Smartphones,Samsung Galaxy S24,6850.3,9,2259.55
+CA-2024-100852,2024-06-05,CG-10335,Consumer,South,Furniture,Tables,Standing Desk 140x70,372.61,1,3.26
+CA-2024-100853,2024-09-26,CG-10387,Home Office,West,Furniture,Tables,Conference Table,1897.1,6,336.53
+CA-2024-100854,2024-09-11,CG-10020,Corporate,South,Technology,Smartphones,Samsung Galaxy S24,3144.77,4,1005.45
+CA-2024-100855,2024-02-21,CG-10293,Corporate,South,Technology,Laptops,MacBook Air M3,9853.41,9,3286.97
+CA-2024-100856,2025-08-01,CG-10030,Corporate,South,Technology,Accessories,Anker USB-C Hub,428.46,9,74.18
+CA-2024-100857,2025-01-20,CG-10062,Home Office,West,Technology,Accessories,Logitech MX Master 3S,384.03,7,136.41
+CA-2024-100858,2025-01-27,CG-10130,Consumer,West,Technology,Printers,Brother HL-L2350DW,474.37,2,107.43
+CA-2024-100859,2025-08-03,CG-10058,Corporate,South,Furniture,Furnishings,Desk Organizer,378.21,9,28.37
+CA-2024-100860,2026-02-05,CG-10454,Corporate,Central,Office Supplies,Paper,Sticky Notes Pack,143.53,9,22.68
+CA-2024-100861,2026-03-21,CG-10188,Corporate,East,Furniture,Furnishings,LED Desk Lamp,163.34,4,17.56
+CA-2024-100862,2025-10-19,CG-10085,Corporate,South,Furniture,Chairs,Secretlab Titan,872.15,2,-5.94
+CA-2024-100863,2025-06-25,CG-10264,Corporate,East,Office Supplies,Paper,Sticky Notes Pack,62.61,4,13.53
+CA-2024-100864,2026-04-22,CG-10207,Home Office,Central,Office Supplies,Appliances,Air Purifier Home,361.3,3,18.74
+CA-2024-100865,2024-06-15,CG-10188,Consumer,East,Office Supplies,Paper,Sticky Notes Pack,14.2,1,3.6
+CA-2024-100866,2025-06-21,CG-10352,Consumer,West,Technology,Smartphones,iPhone 15 Pro,3806.64,5,1396.1
+CA-2024-100867,2025-11-03,CG-10107,Home Office,East,Office Supplies,Binders,Presentation Folder,51.27,5,7.16
+CA-2024-100868,2025-07-04,CG-10417,Corporate,South,Technology,Smartphones,Samsung Galaxy S24,1733.36,2,607.03
+CA-2024-100869,2025-11-08,CG-10106,Corporate,Central,Technology,Printers,Brother HL-L2350DW,248.2,1,52.48
+CA-2024-100870,2024-03-10,CG-10462,Corporate,West,Furniture,Tables,Coffee Table Wood,1078.79,3,188.43
+CA-2024-100871,2025-03-30,CG-10104,Corporate,East,Technology,Smartphones,iPhone 15 Pro,3841.92,5,625.08
+CA-2024-100872,2024-02-21,CG-10386,Consumer,East,Furniture,Bookcases,Industrial Pipe Shelves,277.51,2,12.63
+CA-2024-100873,2025-09-23,CG-10443,Corporate,Central,Technology,Accessories,Apple Pencil,109.32,2,21.17
+CA-2024-100874,2024-05-12,CG-10323,Home Office,East,Furniture,Furnishings,LED Desk Lamp,41.39,1,4.29
+CA-2024-100875,2025-12-22,CG-10012,Consumer,East,Furniture,Chairs,Herman Miller Aeron,3520.36,8,468.75
+CA-2024-100876,2025-05-17,CG-10314,Corporate,East,Office Supplies,Appliances,Dyson Desk Fan,976.24,9,263.44
+CA-2024-100877,2024-07-10,CG-10160,Home Office,West,Office Supplies,Binders,Presentation Folder,29.45,3,8.69
+CA-2024-100878,2025-05-20,CG-10334,Consumer,South,Technology,Smartphones,Google Pixel 8,4616.56,6,1118.04
+CA-2024-100879,2025-08-21,CG-10149,Consumer,East,Technology,Accessories,Anker USB-C Hub,301.21,6,47.98
+CA-2024-100880,2025-06-23,CG-10429,Consumer,Central,Office Supplies,Appliances,Dyson Desk Fan,452.7,4,114.73
+CA-2024-100881,2024-09-04,CG-10302,Corporate,Central,Furniture,Chairs,Herman Miller Aeron,2453.52,5,-92.09
+CA-2024-100882,2025-12-28,CG-10415,Consumer,Central,Furniture,Tables,Standing Desk 140x70,1146.68,3,-44.55
+CA-2024-100883,2024-12-08,CG-10377,Corporate,South,Technology,Accessories,Apple Pencil,103.32,2,36.75
+CA-2024-100884,2025-01-23,CG-10180,Consumer,East,Technology,Printers,Canon imageCLASS,1550.2,6,281.2
+CA-2024-100885,2025-09-24,CG-10416,Corporate,West,Technology,Smartphones,Google Pixel 8,805.84,1,294.12
+CA-2024-100886,2025-07-13,CG-10409,Consumer,Central,Office Supplies,Appliances,Dyson Desk Fan,610.19,5,71.12
+CA-2024-100887,2025-11-27,CG-10175,Corporate,Central,Technology,Printers,Canon imageCLASS,1238.74,5,419.15
+CA-2024-100888,2024-07-18,CG-10216,Corporate,South,Furniture,Furnishings,Desk Organizer,305.93,7,54.88
+CA-2024-100889,2026-02-04,CG-10216,Home Office,South,Technology,Printers,Epson EcoTank,1610.41,7,492.44
+CA-2024-100890,2025-05-21,CG-10480,Corporate,Central,Technology,Accessories,Logitech MX Master 3S,289.2,6,98.56
+CA-2024-100891,2024-10-31,CG-10146,Home Office,South,Furniture,Chairs,Ergohuman Mesh,3104.35,7,-30.38
+CA-2024-100892,2025-06-24,CG-10151,Consumer,West,Office Supplies,Paper,Premium Copy Paper A4,126.68,9,21.36
+CA-2024-100893,2024-07-04,CG-10398,Consumer,South,Furniture,Bookcases,Billy Bookcase,1016.6,7,153.88
+CA-2024-100894,2025-03-21,CG-10238,Consumer,Central,Furniture,Chairs,Herman Miller Aeron,2739.3,6,26.25
+CA-2024-100895,2025-09-23,CG-10101,Corporate,South,Technology,Printers,Epson EcoTank,2179.71,8,493.21
+CA-2024-100896,2024-08-05,CG-10445,Consumer,West,Office Supplies,Paper,Notebook Grid Journal,101.29,7,18.84
+CA-2024-100897,2025-02-27,CG-10012,Home Office,East,Technology,Laptops,Lenovo ThinkPad X1,4586.99,4,899.55
+CA-2024-100898,2024-05-13,CG-10472,Home Office,South,Technology,Laptops,MacBook Air M3,5425.38,5,1382.02
+CA-2024-100899,2024-04-12,CG-10481,Home Office,East,Technology,Laptops,MacBook Air M3,2440.04,2,648.2
+CA-2024-100900,2024-04-30,CG-10398,Corporate,West,Office Supplies,Binders,Sheet Protectors Pack,75.02,8,9.04
+CA-2024-100901,2026-01-05,CG-10273,Corporate,South,Furniture,Furnishings,Desk Organizer,251.27,6,7.63
+CA-2024-100902,2025-09-19,CG-10338,Corporate,West,Technology,Laptops,MacBook Air M3,3952.17,3,854.7
+CA-2024-100903,2026-05-23,CG-10086,Home Office,West,Technology,Printers,Canon imageCLASS,264.34,1,73.34
+CA-2024-100904,2025-08-21,CG-10403,Home Office,Central,Office Supplies,Paper,Premium Copy Paper A4,28.17,2,3.62
+CA-2024-100905,2024-03-24,CG-10271,Corporate,West,Furniture,Bookcases,Ladder Shelf,446.97,3,18.06
+CA-2024-100906,2024-05-02,CG-10136,Consumer,Central,Technology,Laptops,Lenovo ThinkPad X1,2173.19,2,545.27
+CA-2024-100907,2025-04-27,CG-10395,Home Office,South,Office Supplies,Paper,Sticky Notes Pack,112.5,8,6.54
+CA-2024-100908,2024-01-21,CG-10394,Home Office,Central,Office Supplies,Appliances,Dyson Desk Fan,558.57,5,69.99
+CA-2024-100909,2026-03-28,CG-10151,Consumer,East,Furniture,Furnishings,LED Desk Lamp,395.03,9,-14.23
+CA-2024-100910,2025-10-19,CG-10353,Home Office,East,Technology,Accessories,Apple Pencil,107.71,2,16.43
+CA-2024-100911,2025-01-30,CG-10100,Consumer,West,Furniture,Bookcases,Ladder Shelf,149.97,1,-3.37
+CA-2024-100912,2025-10-15,CG-10428,Corporate,East,Furniture,Tables,Coffee Table Wood,2595.95,8,-35.29
+CA-2024-100913,2024-08-16,CG-10376,Corporate,West,Office Supplies,Art,Watercolor Paint Set,139.68,6,15.49
+CA-2024-100914,2025-07-09,CG-10332,Consumer,Central,Office Supplies,Art,Faber-Castell Dual Markers,50.22,2,5.81
+CA-2024-100915,2024-04-25,CG-10093,Corporate,South,Office Supplies,Binders,Presentation Folder,21.16,2,4.66
+CA-2024-100916,2024-04-27,CG-10237,Consumer,South,Office Supplies,Appliances,Mini Fridge 4L,127.28,1,11.25
+CA-2024-100917,2024-04-12,CG-10063,Home Office,West,Technology,Smartphones,Samsung Galaxy S24,5832.1,7,1152.4
+CA-2024-100918,2024-07-08,CG-10359,Home Office,West,Technology,Laptops,Dell XPS 13,4387.59,4,1047.46
+CA-2024-100919,2025-02-12,CG-10007,Corporate,South,Technology,Accessories,Keychron K2 Keyboard,186.37,4,44.46
+CA-2024-100920,2026-05-21,CG-10323,Home Office,Central,Office Supplies,Paper,Sticky Notes Pack,30.26,2,7.11
+CA-2024-100921,2024-10-30,CG-10115,Corporate,East,Technology,Laptops,MacBook Air M3,4407.77,4,1274.77
+CA-2024-100922,2024-02-08,CG-10119,Home Office,South,Office Supplies,Appliances,Dyson Desk Fan,484.79,4,99.33
+CA-2024-100923,2024-07-31,CG-10123,Home Office,West,Technology,Printers,Epson EcoTank,802.73,3,151.84
+CA-2024-100924,2024-04-14,CG-10466,Home Office,South,Furniture,Furnishings,Memory Foam Cushion,220.67,6,5.69
+CA-2024-100925,2024-08-08,CG-10379,Corporate,West,Technology,Accessories,Anker USB-C Hub,53.36,1,20.83
+CA-2024-100926,2025-12-12,CG-10357,Corporate,South,Technology,Accessories,Anker USB-C Hub,424.31,8,117.63
+CA-2024-100927,2024-09-13,CG-10235,Consumer,West,Technology,Smartphones,Samsung Galaxy S24,6997.24,8,1840.65
+CA-2024-100928,2025-01-10,CG-10087,Home Office,West,Office Supplies,Art,Faber-Castell Dual Markers,161.04,6,43.53
+CA-2024-100929,2026-02-02,CG-10190,Home Office,West,Furniture,Tables,Solid Oak Dining Table,2532.15,8,272.96
+CA-2024-100930,2024-10-28,CG-10038,Corporate,East,Office Supplies,Appliances,Air Purifier Home,241.25,2,60.84
+CA-2024-100931,2024-09-29,CG-10161,Home Office,West,Furniture,Furnishings,LED Desk Lamp,348.64,9,-0.48
+CA-2024-100932,2024-07-23,CG-10405,Corporate,East,Technology,Laptops,Dell XPS 13,9998.89,8,2399.71
+CA-2024-100933,2024-10-02,CG-10313,Home Office,West,Furniture,Chairs,Herman Miller Aeron,3976.05,9,265.09
+CA-2024-100934,2025-11-19,CG-10177,Consumer,Central,Furniture,Tables,Conference Table,2411.54,7,-63.67
+CA-2024-100935,2026-04-03,CG-10360,Consumer,South,Furniture,Furnishings,LED Desk Lamp,294.73,8,34.78
+CA-2024-100936,2026-05-19,CG-10235,Home Office,South,Office Supplies,Binders,3-Ring Binder 2-inch,81.54,8,18.54
+CA-2024-100937,2024-04-12,CG-10396,Home Office,South,Office Supplies,Art,Watercolor Paint Set,218.2,8,61.08
+CA-2024-100938,2024-11-28,CG-10439,Home Office,South,Technology,Printers,Brother HL-L2350DW,252.08,1,77.48
+CA-2024-100939,2025-09-17,CG-10284,Home Office,Central,Office Supplies,Appliances,Nespresso Coffee Machine,127.92,1,27.63
+CA-2024-100940,2025-12-13,CG-10023,Corporate,Central,Technology,Smartphones,Google Pixel 8,4065.16,5,1572.98
+CA-2024-100941,2026-06-08,CG-10363,Corporate,East,Technology,Printers,Canon imageCLASS,2315.52,9,863.72
+CA-2024-100942,2026-04-18,CG-10422,Home Office,West,Technology,Accessories,Logitech MX Master 3S,354.55,7,61.0
+CA-2024-100943,2024-02-21,CG-10091,Consumer,West,Technology,Laptops,HP Spectre x360,9485.96,8,3455.14
+CA-2024-100944,2026-05-30,CG-10064,Home Office,West,Technology,Laptops,HP Spectre x360,1238.48,1,347.61
+CA-2024-100945,2024-06-14,CG-10038,Consumer,East,Technology,Printers,Epson EcoTank,1713.62,7,342.36
+CA-2024-100946,2025-11-18,CG-10396,Consumer,Central,Furniture,Bookcases,Corner Bookcase,987.91,6,65.52
+CA-2024-100947,2024-06-11,CG-10226,Corporate,South,Furniture,Chairs,Steelcase Gesture,2451.4,5,347.39
+CA-2024-100948,2024-04-05,CG-10382,Corporate,South,Furniture,Bookcases,Ladder Shelf,1197.79,8,-37.27
+CA-2024-100949,2025-08-04,CG-10404,Consumer,Central,Technology,Laptops,Lenovo ThinkPad X1,6867.16,6,1066.19
+CA-2024-100950,2025-01-13,CG-10276,Home Office,West,Office Supplies,Paper,Cardstock Heavyweight,32.81,2,5.61
+CA-2024-100951,2026-03-09,CG-10123,Corporate,South,Furniture,Tables,Coffee Table Wood,317.3,1,23.73
+CA-2024-100952,2026-04-03,CG-10135,Corporate,East,Technology,Accessories,Apple Pencil,311.11,6,123.04
+CA-2024-100953,2024-05-07,CG-10364,Corporate,East,Office Supplies,Binders,Sheet Protectors Pack,41.62,4,10.95
+CA-2024-100954,2024-08-06,CG-10443,Corporate,Central,Technology,Printers,Canon imageCLASS,1651.89,7,433.24
+CA-2024-100955,2026-04-17,CG-10379,Consumer,West,Office Supplies,Binders,Expanding File Organizer,51.22,5,9.48
+CA-2024-100956,2024-07-22,CG-10213,Home Office,Central,Furniture,Chairs,Secretlab Titan,1477.02,3,-32.35
+CA-2024-100957,2024-08-27,CG-10402,Home Office,Central,Technology,Smartphones,OnePlus 12,5500.11,7,1124.36
+CA-2024-100958,2025-11-06,CG-10277,Consumer,South,Office Supplies,Paper,Sticky Notes Pack,16.39,1,3.31
+CA-2024-100959,2026-06-08,CG-10280,Home Office,East,Office Supplies,Art,Sketchbook A4,101.19,4,12.13
+CA-2024-100960,2025-08-17,CG-10490,Consumer,Central,Technology,Printers,Epson EcoTank,1606.81,7,584.35
+CA-2024-100961,2025-12-02,CG-10397,Home Office,West,Office Supplies,Art,Faber-Castell Dual Markers,47.26,2,4.87
+CA-2024-100962,2025-12-06,CG-10016,Home Office,East,Technology,Smartphones,iPhone 15 Pro,2198.41,3,527.32
+CA-2024-100963,2024-08-16,CG-10450,Consumer,West,Office Supplies,Appliances,Dyson Desk Fan,911.45,7,243.35
+CA-2024-100964,2024-12-28,CG-10157,Home Office,Central,Furniture,Bookcases,Corner Bookcase,954.89,6,183.18
+CA-2024-100965,2025-08-26,CG-10286,Home Office,East,Technology,Smartphones,Google Pixel 8,800.45,1,148.97
+CA-2024-100966,2024-04-01,CG-10139,Consumer,East,Technology,Smartphones,OnePlus 12,721.36,1,245.44
+CA-2024-100967,2025-12-18,CG-10287,Home Office,East,Office Supplies,Binders,3-Ring Binder 2-inch,43.64,4,4.8
+CA-2024-100968,2025-08-20,CG-10153,Corporate,Central,Furniture,Chairs,Ergohuman Mesh,1914.75,4,-39.88
+CA-2024-100969,2024-04-27,CG-10485,Home Office,East,Furniture,Bookcases,Ladder Shelf,594.28,4,-4.54
+CA-2024-100970,2026-04-28,CG-10149,Corporate,South,Furniture,Furnishings,Desk Organizer,156.04,4,28.3
+CA-2024-100971,2025-01-21,CG-10473,Home Office,East,Furniture,Bookcases,Industrial Pipe Shelves,296.26,2,10.35
+CA-2024-100972,2024-05-20,CG-10289,Consumer,West,Technology,Accessories,Logitech MX Master 3S,415.61,8,126.37
+CA-2024-100973,2025-01-03,CG-10094,Home Office,South,Office Supplies,Binders,Expanding File Organizer,9.89,1,1.86
+CA-2024-100974,2026-05-04,CG-10340,Home Office,East,Technology,Laptops,Dell XPS 13,7775.42,6,2686.28
+CA-2024-100975,2026-06-05,CG-10023,Home Office,West,Technology,Smartphones,iPhone 15 Pro,4965.91,6,1403.4
+CA-2024-100976,2026-05-22,CG-10088,Consumer,East,Office Supplies,Binders,Expanding File Organizer,28.83,3,5.22
+CA-2024-100977,2024-09-02,CG-10227,Corporate,East,Furniture,Furnishings,Memory Foam Cushion,249.26,6,22.18
+CA-2024-100978,2025-07-04,CG-10455,Home Office,South,Office Supplies,Paper,Premium Copy Paper A4,32.69,2,2.2
+CA-2024-100979,2025-12-13,CG-10128,Home Office,Central,Technology,Smartphones,Samsung Galaxy S24,1682.03,2,586.24
+CA-2024-100980,2025-02-18,CG-10198,Home Office,South,Office Supplies,Art,Watercolor Paint Set,104.49,4,10.18
+CA-2024-100981,2024-02-26,CG-10050,Corporate,Central,Office Supplies,Binders,Presentation Folder,39.27,4,6.17
+CA-2024-100982,2024-03-24,CG-10482,Home Office,West,Office Supplies,Binders,Presentation Folder,47.96,5,9.26
+CA-2024-100983,2026-02-07,CG-10467,Corporate,East,Technology,Accessories,Logitech MX Master 3S,365.83,8,140.17
+CA-2024-100984,2025-02-07,CG-10082,Consumer,West,Furniture,Chairs,Ergohuman Mesh,1708.69,4,-58.41
+CA-2024-100985,2026-05-12,CG-10311,Consumer,South,Technology,Printers,Epson EcoTank,502.76,2,157.8
+CA-2024-100986,2025-05-11,CG-10075,Home Office,Central,Office Supplies,Paper,Premium Copy Paper A4,13.55,1,1.94
+CA-2024-100987,2024-10-11,CG-10427,Home Office,South,Furniture,Bookcases,Industrial Pipe Shelves,437.3,3,44.83
+CA-2024-100988,2024-04-15,CG-10130,Consumer,West,Office Supplies,Art,Sketchbook A4,220.79,9,58.03
+CA-2024-100989,2025-10-02,CG-10073,Consumer,Central,Technology,Printers,HP LaserJet Pro,2222.4,9,454.63
+CA-2024-100990,2026-05-23,CG-10299,Home Office,East,Furniture,Bookcases,Corner Bookcase,1043.41,7,102.07
+CA-2024-100991,2025-01-05,CG-10037,Home Office,Central,Furniture,Chairs,Herman Miller Aeron,456.76,1,66.98
+CA-2024-100992,2024-11-23,CG-10445,Consumer,East,Furniture,Tables,Coffee Table Wood,1261.15,4,-59.59
+CA-2024-100993,2024-07-20,CG-10408,Consumer,South,Technology,Smartphones,iPhone 15 Pro,1724.33,2,449.15
+CA-2024-100994,2024-06-24,CG-10033,Corporate,Central,Technology,Printers,Canon imageCLASS,2409.06,9,805.45
+CA-2024-100995,2024-02-11,CG-10085,Consumer,South,Office Supplies,Art,Watercolor Paint Set,235.12,9,18.47
+CA-2024-100996,2024-11-15,CG-10041,Home Office,Central,Office Supplies,Appliances,Mini Fridge 4L,1010.35,9,281.68
+CA-2024-100997,2024-01-09,CG-10060,Consumer,East,Technology,Accessories,Keychron K2 Keyboard,273.87,6,107.67
+CA-2024-100998,2024-03-02,CG-10349,Corporate,West,Technology,Accessories,Keychron K2 Keyboard,184.51,4,67.81
+CA-2024-100999,2025-03-21,CG-10208,Corporate,South,Office Supplies,Appliances,Dyson Desk Fan,594.41,5,176.73

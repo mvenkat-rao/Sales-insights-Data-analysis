@@ -1,0 +1,785 @@
+{
+    "metadata": {
+        "last_updated": "2026-07-11 17:32:52",
+        "superstore_total_sales": 1536504.64,
+        "superstore_total_profit": 329489.94,
+        "amazon_total_sales": 72709.25,
+        "amazon_total_profit": 16222.45
+    },
+    "superstore": {
+        "monthly_sales": [
+            {
+                "YearMonth": "2024-01",
+                "Sales": 35728.2,
+                "Profit": 5748.35
+            },
+            {
+                "YearMonth": "2024-02",
+                "Sales": 67349.5,
+                "Profit": 16467.45
+            },
+            {
+                "YearMonth": "2024-03",
+                "Sales": 44121.8,
+                "Profit": 8740.63
+            },
+            {
+                "YearMonth": "2024-04",
+                "Sales": 67809.35,
+                "Profit": 13368.54
+            },
+            {
+                "YearMonth": "2024-05",
+                "Sales": 36558.33,
+                "Profit": 7044.2
+            },
+            {
+                "YearMonth": "2024-06",
+                "Sales": 46623.18,
+                "Profit": 12458.17
+            },
+            {
+                "YearMonth": "2024-07",
+                "Sales": 69087.31,
+                "Profit": 17084.37
+            },
+            {
+                "YearMonth": "2024-08",
+                "Sales": 51468.32,
+                "Profit": 9653.44
+            },
+            {
+                "YearMonth": "2024-09",
+                "Sales": 66997.22,
+                "Profit": 12614.58
+            },
+            {
+                "YearMonth": "2024-10",
+                "Sales": 84343.09,
+                "Profit": 14970.3
+            },
+            {
+                "YearMonth": "2024-11",
+                "Sales": 46863.43,
+                "Profit": 12154.2
+            },
+            {
+                "YearMonth": "2024-12",
+                "Sales": 62505.89,
+                "Profit": 18356.74
+            },
+            {
+                "YearMonth": "2025-01",
+                "Sales": 51330.32,
+                "Profit": 10505.06
+            },
+            {
+                "YearMonth": "2025-02",
+                "Sales": 58533.17,
+                "Profit": 11572.51
+            },
+            {
+                "YearMonth": "2025-03",
+                "Sales": 51481.88,
+                "Profit": 8990.77
+            },
+            {
+                "YearMonth": "2025-04",
+                "Sales": 35294.19,
+                "Profit": 7731.04
+            },
+            {
+                "YearMonth": "2025-05",
+                "Sales": 68441.11,
+                "Profit": 16112.02
+            },
+            {
+                "YearMonth": "2025-06",
+                "Sales": 44813.99,
+                "Profit": 9287.38
+            },
+            {
+                "YearMonth": "2025-07",
+                "Sales": 59520.2,
+                "Profit": 13524.34
+            },
+            {
+                "YearMonth": "2025-08",
+                "Sales": 49825.04,
+                "Profit": 10737.539999999999
+            },
+            {
+                "YearMonth": "2025-09",
+                "Sales": 50417.189999999995,
+                "Profit": 10762.82
+            },
+            {
+                "YearMonth": "2025-10",
+                "Sales": 46813.43,
+                "Profit": 10500.59
+            },
+            {
+                "YearMonth": "2025-11",
+                "Sales": 24481.12,
+                "Profit": 4095.9300000000003
+            },
+            {
+                "YearMonth": "2025-12",
+                "Sales": 67893.28,
+                "Profit": 16597.59
+            },
+            {
+                "YearMonth": "2026-01",
+                "Sales": 57205.61,
+                "Profit": 10092.6
+            },
+            {
+                "YearMonth": "2026-02",
+                "Sales": 30374.03,
+                "Profit": 6769.639999999999
+            },
+            {
+                "YearMonth": "2026-03",
+                "Sales": 42609.33,
+                "Profit": 9116.4
+            },
+            {
+                "YearMonth": "2026-04",
+                "Sales": 40444.72,
+                "Profit": 7613.21
+            },
+            {
+                "YearMonth": "2026-05",
+                "Sales": 52490.86,
+                "Profit": 11903.15
+            },
+            {
+                "YearMonth": "2026-06",
+                "Sales": 25079.55,
+                "Profit": 4916.38
+            }
+        ],
+        "best_sellers": [
+            {
+                "Product Name": "MacBook Air M3",
+                "Category": "Technology",
+                "Sales": 151852.14,
+                "Quantity": 129,
+                "Profit": 45152.11
+            },
+            {
+                "Product Name": "HP Spectre x360",
+                "Category": "Technology",
+                "Sales": 149580.75,
+                "Quantity": 125,
+                "Profit": 42515.43
+            },
+            {
+                "Product Name": "Google Pixel 8",
+                "Category": "Technology",
+                "Sales": 119792.57,
+                "Quantity": 150,
+                "Profit": 31380.46
+            },
+            {
+                "Product Name": "Dell XPS 13",
+                "Category": "Technology",
+                "Sales": 114012.20999999999,
+                "Quantity": 96,
+                "Profit": 28922.300000000003
+            },
+            {
+                "Product Name": "Samsung Galaxy S24",
+                "Category": "Technology",
+                "Sales": 110418.15,
+                "Quantity": 136,
+                "Profit": 30047.28
+            },
+            {
+                "Product Name": "Lenovo ThinkPad X1",
+                "Category": "Technology",
+                "Sales": 101484.75,
+                "Quantity": 87,
+                "Profit": 23796.74
+            },
+            {
+                "Product Name": "iPhone 15 Pro",
+                "Category": "Technology",
+                "Sales": 91396.28,
+                "Quantity": 114,
+                "Profit": 26562.48
+            },
+            {
+                "Product Name": "OnePlus 12",
+                "Category": "Technology",
+                "Sales": 84869.11,
+                "Quantity": 108,
+                "Profit": 24046.5
+            },
+            {
+                "Product Name": "Steelcase Gesture",
+                "Category": "Furniture",
+                "Sales": 59743.57,
+                "Quantity": 133,
+                "Profit": 5162.0
+            },
+            {
+                "Product Name": "Ergohuman Mesh",
+                "Category": "Furniture",
+                "Sales": 50265.1,
+                "Quantity": 114,
+                "Profit": 1492.0900000000001
+            }
+        ],
+        "regions": [
+            {
+                "Region": "East",
+                "Sales": 446828.22,
+                "Profit": 93174.56
+            },
+            {
+                "Region": "Central",
+                "Sales": 373242.56,
+                "Profit": 74524.06
+            },
+            {
+                "Region": "South",
+                "Sales": 360439.84,
+                "Profit": 81117.41
+            },
+            {
+                "Region": "West",
+                "Sales": 355994.02,
+                "Profit": 80673.91
+            }
+        ],
+        "segments": [
+            {
+                "Segment": "At-Risk/Hibernating",
+                "MonetaryValue": 97692.06,
+                "Profit": 18266.1,
+                "Customer Count": 163
+            },
+            {
+                "Segment": "High-Value Champions",
+                "MonetaryValue": 800561.74,
+                "Profit": 186173.76,
+                "Customer Count": 85
+            },
+            {
+                "Segment": "Loyal Customers",
+                "MonetaryValue": 543193.81,
+                "Profit": 110944.48,
+                "Customer Count": 140
+            },
+            {
+                "Segment": "Needs Attention",
+                "MonetaryValue": 95057.03,
+                "Profit": 14105.6,
+                "Customer Count": 34
+            }
+        ],
+        "categories": [
+            {
+                "Category": "Furniture",
+                "Sales": 407825.81,
+                "Profit": 27128.67,
+                "Profit Margin %": 6.65
+            },
+            {
+                "Category": "Office Supplies",
+                "Sales": 66075.05,
+                "Profit": 12088.52,
+                "Profit Margin %": 18.3
+            },
+            {
+                "Category": "Technology",
+                "Sales": 1062603.78,
+                "Profit": 290272.75,
+                "Profit Margin %": 27.32
+            }
+        ],
+        "forecast": [
+            {
+                "Month": "2024-01",
+                "Actual Sales": 35728.2,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-02",
+                "Actual Sales": 67349.5,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-03",
+                "Actual Sales": 44121.8,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-04",
+                "Actual Sales": 67809.35,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-05",
+                "Actual Sales": 36558.33,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-06",
+                "Actual Sales": 46623.18,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-07",
+                "Actual Sales": 69087.31,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-08",
+                "Actual Sales": 51468.32,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-09",
+                "Actual Sales": 66997.22,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-10",
+                "Actual Sales": 84343.09,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-11",
+                "Actual Sales": 46863.43,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2024-12",
+                "Actual Sales": 62505.89,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-01",
+                "Actual Sales": 51330.32,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-02",
+                "Actual Sales": 58533.17,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-03",
+                "Actual Sales": 51481.88,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-04",
+                "Actual Sales": 35294.19,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-05",
+                "Actual Sales": 68441.11,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-06",
+                "Actual Sales": 44813.99,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-07",
+                "Actual Sales": 59520.2,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-08",
+                "Actual Sales": 49825.04,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-09",
+                "Actual Sales": 50417.19,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-10",
+                "Actual Sales": 46813.43,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-11",
+                "Actual Sales": 24481.12,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2025-12",
+                "Actual Sales": 67893.28,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-01",
+                "Actual Sales": 57205.61,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-02",
+                "Actual Sales": 30374.03,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-03",
+                "Actual Sales": 42609.33,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-04",
+                "Actual Sales": 40444.72,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-05",
+                "Actual Sales": 52490.86,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-06",
+                "Actual Sales": 25079.55,
+                "Forecasted Sales": null
+            },
+            {
+                "Month": "2026-07",
+                "Actual Sales": null,
+                "Forecasted Sales": 42995.11
+            },
+            {
+                "Month": "2026-08",
+                "Actual Sales": null,
+                "Forecasted Sales": 42464.67
+            },
+            {
+                "Month": "2026-09",
+                "Actual Sales": null,
+                "Forecasted Sales": 41934.24
+            },
+            {
+                "Month": "2026-10",
+                "Actual Sales": null,
+                "Forecasted Sales": 41403.81
+            },
+            {
+                "Month": "2026-11",
+                "Actual Sales": null,
+                "Forecasted Sales": 40873.37
+            },
+            {
+                "Month": "2026-12",
+                "Actual Sales": null,
+                "Forecasted Sales": 40342.94
+            }
+        ]
+    },
+    "amazon": {
+        "monthly_sales": [
+            {
+                "YearMonth": "2024-01",
+                "Sales": 2325.2599999999998,
+                "Profit": 542.66
+            },
+            {
+                "YearMonth": "2024-02",
+                "Sales": 2086.72,
+                "Profit": 430.08
+            },
+            {
+                "YearMonth": "2024-03",
+                "Sales": 2370.96,
+                "Profit": 535.9300000000001
+            },
+            {
+                "YearMonth": "2024-04",
+                "Sales": 2589.52,
+                "Profit": 607.62
+            },
+            {
+                "YearMonth": "2024-05",
+                "Sales": 2546.67,
+                "Profit": 580.99
+            },
+            {
+                "YearMonth": "2024-06",
+                "Sales": 2759.13,
+                "Profit": 638.51
+            },
+            {
+                "YearMonth": "2024-07",
+                "Sales": 2154.71,
+                "Profit": 476.0
+            },
+            {
+                "YearMonth": "2024-08",
+                "Sales": 2333.38,
+                "Profit": 532.33
+            },
+            {
+                "YearMonth": "2024-09",
+                "Sales": 3054.3,
+                "Profit": 674.39
+            },
+            {
+                "YearMonth": "2024-10",
+                "Sales": 2396.29,
+                "Profit": 548.58
+            },
+            {
+                "YearMonth": "2024-11",
+                "Sales": 1938.59,
+                "Profit": 451.88
+            },
+            {
+                "YearMonth": "2024-12",
+                "Sales": 2349.75,
+                "Profit": 500.62
+            },
+            {
+                "YearMonth": "2025-01",
+                "Sales": 2634.53,
+                "Profit": 555.37
+            },
+            {
+                "YearMonth": "2025-02",
+                "Sales": 2291.61,
+                "Profit": 525.84
+            },
+            {
+                "YearMonth": "2025-03",
+                "Sales": 2586.78,
+                "Profit": 548.87
+            },
+            {
+                "YearMonth": "2025-04",
+                "Sales": 2955.2,
+                "Profit": 685.19
+            },
+            {
+                "YearMonth": "2025-05",
+                "Sales": 2345.29,
+                "Profit": 551.85
+            },
+            {
+                "YearMonth": "2025-06",
+                "Sales": 1832.39,
+                "Profit": 417.66
+            },
+            {
+                "YearMonth": "2025-07",
+                "Sales": 3173.6,
+                "Profit": 686.79
+            },
+            {
+                "YearMonth": "2025-08",
+                "Sales": 1896.95,
+                "Profit": 431.17
+            },
+            {
+                "YearMonth": "2025-09",
+                "Sales": 2499.64,
+                "Profit": 525.5699999999999
+            },
+            {
+                "YearMonth": "2025-10",
+                "Sales": 2239.7799999999997,
+                "Profit": 456.52
+            },
+            {
+                "YearMonth": "2025-11",
+                "Sales": 2869.91,
+                "Profit": 625.3
+            },
+            {
+                "YearMonth": "2025-12",
+                "Sales": 2308.5,
+                "Profit": 516.96
+            },
+            {
+                "YearMonth": "2026-01",
+                "Sales": 3033.88,
+                "Profit": 709.61
+            },
+            {
+                "YearMonth": "2026-02",
+                "Sales": 2586.71,
+                "Profit": 591.4
+            },
+            {
+                "YearMonth": "2026-03",
+                "Sales": 2612.21,
+                "Profit": 592.11
+            },
+            {
+                "YearMonth": "2026-04",
+                "Sales": 2170.37,
+                "Profit": 458.18
+            },
+            {
+                "YearMonth": "2026-05",
+                "Sales": 2470.15,
+                "Profit": 553.07
+            },
+            {
+                "YearMonth": "2026-06",
+                "Sales": 1296.47,
+                "Profit": 271.4
+            }
+        ],
+        "best_sellers": [
+            {
+                "Product Title": "Smart Watch Fitness Tracker",
+                "Category": "Electronics",
+                "Sales": 4654.17,
+                "Quantity": 106,
+                "Rating": 4.2,
+                "Review Count": 123215
+            },
+            {
+                "Product Title": "Portable Bluetooth Speaker Waterproof",
+                "Category": "Electronics",
+                "Sales": 4218.19,
+                "Quantity": 96,
+                "Rating": 4.17,
+                "Review Count": 110240
+            },
+            {
+                "Product Title": "Noise Cancelling Headphones Over-Ear",
+                "Category": "Electronics",
+                "Sales": 4162.54,
+                "Quantity": 96,
+                "Rating": 4.08,
+                "Review Count": 102365
+            },
+            {
+                "Product Title": "Fast Charging USB-C Cable",
+                "Category": "Electronics",
+                "Sales": 4142.11,
+                "Quantity": 95,
+                "Rating": 4.27,
+                "Review Count": 128912
+            },
+            {
+                "Product Title": "Wireless Earbuds Bluetooth 5.3",
+                "Category": "Electronics",
+                "Sales": 3937.78,
+                "Quantity": 90,
+                "Rating": 4.19,
+                "Review Count": 99830
+            },
+            {
+                "Product Title": "Hydration Backpack with 2L Bladder",
+                "Category": "Sports & Outdoors",
+                "Sales": 3393.62,
+                "Quantity": 114,
+                "Rating": 4.25,
+                "Review Count": 140529
+            },
+            {
+                "Product Title": "Electric Kettle 1.7L",
+                "Category": "Home & Kitchen",
+                "Sales": 3324.41,
+                "Quantity": 97,
+                "Rating": 4.14,
+                "Review Count": 113643
+            },
+            {
+                "Product Title": "Bedsheet Set Queen Microfiber",
+                "Category": "Home & Kitchen",
+                "Sales": 3131.98,
+                "Quantity": 91,
+                "Rating": 4.12,
+                "Review Count": 110281
+            },
+            {
+                "Product Title": "Stainless Steel Water Bottle 32oz",
+                "Category": "Home & Kitchen",
+                "Sales": 3110.94,
+                "Quantity": 90,
+                "Rating": 4.14,
+                "Review Count": 109504
+            },
+            {
+                "Product Title": "Robot Vacuum Cleaner Self-Charging",
+                "Category": "Home & Kitchen",
+                "Sales": 3098.5,
+                "Quantity": 91,
+                "Rating": 4.19,
+                "Review Count": 119027
+            }
+        ],
+        "payments": [
+            {
+                "Payment Method": "UPI",
+                "Sales": 16073.24,
+                "Quantity": 544
+            },
+            {
+                "Payment Method": "Cash on Delivery",
+                "Sales": 15770.25,
+                "Quantity": 504
+            },
+            {
+                "Payment Method": "Credit Card",
+                "Sales": 14022.18,
+                "Quantity": 467
+            },
+            {
+                "Payment Method": "Debit Card",
+                "Sales": 13863.22,
+                "Quantity": 471
+            },
+            {
+                "Payment Method": "Net Banking",
+                "Sales": 12980.36,
+                "Quantity": 438
+            }
+        ],
+        "categories": [
+            {
+                "Category": "Electronics",
+                "Sales": 21114.79,
+                "Profit": 4761.92,
+                "Quantity": 483,
+                "Rating": 4.18
+            },
+            {
+                "Category": "Home & Kitchen",
+                "Sales": 15377.14,
+                "Profit": 3347.92,
+                "Quantity": 447,
+                "Rating": 4.16
+            },
+            {
+                "Category": "Sports & Outdoors",
+                "Sales": 14022.44,
+                "Profit": 3136.61,
+                "Quantity": 477,
+                "Rating": 4.21
+            },
+            {
+                "Category": "Clothing & Fashion",
+                "Sales": 11937.83,
+                "Profit": 2677.41,
+                "Quantity": 490,
+                "Rating": 4.17
+            },
+            {
+                "Category": "Beauty & Personal Care",
+                "Sales": 10257.05,
+                "Profit": 2298.59,
+                "Quantity": 527,
+                "Rating": 4.18
+            }
+        ]
+    }
+}
